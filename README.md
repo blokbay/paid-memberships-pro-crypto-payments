@@ -2,6 +2,8 @@
 
 # Blokbay Crypto Payment Gateway for Paid Memberships Pro: USDT, USDC, Bitcoin
 
+> **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
+
 **Full guide, FAQ and setup in 16 languages: [Crypto payment gateway for Paid Memberships Pro](https://blokbay.com/crypto-payment-gateway/paid-memberships-pro)**
 
 Crypto payment gateway for Paid Memberships Pro (PMPro): a WordPress plugin that lets membership sites, communities, newsletters and course creators sell one-time and recurring membership levels paid in USDT, USDC, ETH, Bitcoin or SOL, straight to their own wallet. 1% per payment, no monthly fee. License GPL-2.0-or-later.

@@ -117,6 +117,36 @@ class Blokbay_PMPro_Settings {
 	}
 
 	/**
+	 * Keys and API address for the one-click connection (Blokbay_PMPro_Connect).
+	 *
+	 * @return array
+	 */
+	public static function connection_settings() {
+		return array(
+			'secret_key'     => self::get( 'secret_key' ),
+			'public_key'     => self::get( 'public_key' ),
+			'webhook_secret' => self::get( 'webhook_secret' ),
+			'base_url'       => self::get( 'base_url' ),
+		);
+	}
+
+	/**
+	 * Saves the keys received from the one-click connection; every other setting stays as it is.
+	 *
+	 * @param array $keys secret_key, public_key, webhook_secret.
+	 */
+	public static function save_connection( array $keys ) {
+		$all = get_option( self::OPTION, array() );
+		$all = array_merge( self::defaults(), is_array( $all ) ? $all : array() );
+		foreach ( array( 'secret_key', 'public_key', 'webhook_secret' ) as $name ) {
+			if ( isset( $keys[ $name ] ) ) {
+				$all[ $name ] = Blokbay_PMPro_API::clean_key( $keys[ $name ] );
+			}
+		}
+		update_option( self::OPTION, $all, false );
+	}
+
+	/**
 	 * Saves the values posted from the Paid Memberships Pro payment settings form (its nonce is checked by Paid Memberships Pro before
 	 * the gateway save method runs).
 	 */
@@ -132,6 +162,7 @@ class Blokbay_PMPro_Settings {
 	public static function render() {
 		$o = self::OPTION;
 		$c = Blokbay_PMPro_API::supported( (string) get_option( 'pmpro_currency', 'USD' ) );
+		echo Blokbay_PMPro_Connect::settings_top( self::api() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- HTML built and escaped piece by piece in Blokbay_PMPro_Connect (it contains form fields, which wp_kses_post would remove).
 		?>
 		<p><?php esc_html_e( 'Accept USDT, USDC, ETH, BTC and SOL for your memberships. Each payment goes straight to your wallet: Blokbay never holds the funds. Fixed fee of 1% per payment, no monthly cost, no documents to send.', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' ); ?></p>
 		<p>

@@ -45,7 +45,7 @@ A crypto wallet cannot be charged automatically, and this plugin never tries to.
 | Renewal model | Email with a Pay now link before each renewal (no automatic wallet charge) |
 | Requirements | WordPress 6.7+, Paid Memberships Pro 3.5+ (tested with 3.9.3), PHP 7.4+ |
 | License | GPL-2.0-or-later |
-| Version | 1.0.0 |
+| Version | 1.1.0 |
 
 ## Limits
 - Blokbay works as the **primary** payment gateway of Paid Memberships Pro: it cannot yet be offered next to Stripe or PayPal on the same checkout.

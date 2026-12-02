@@ -13,13 +13,208 @@ msgstr ""
 "X-Domain: blokbay-crypto-payment-gateway-for-paid-memberships-pro\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:60
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:77
 msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro needs the Paid Memberships Pro plugin. Install and activate it to accept crypto payments for your memberships."
 msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro memerlukan plugin Paid Memberships Pro. Pasang dan aktifkan untuk menerima pembayaran kripto bagi keanggotaan Anda."
 
-#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:89 includes/class-pmprogateway-blokbay.php:79
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:106 includes/class-pmprogateway-blokbay.php:79
 msgid "Settings"
 msgstr "Pengaturan"
+
+#: includes/class-blokbay-pmpro-connect.php:176
+msgid "Sorry, you are not allowed to do that."
+msgstr "Maaf, kamu tidak diizinkan melakukan itu."
+
+#: includes/class-blokbay-pmpro-connect.php:430
+msgid "OK:"
+msgstr "OK:"
+
+#: includes/class-blokbay-pmpro-connect.php:430
+msgid "To do:"
+msgstr "Perlu dilakukan:"
+
+#: includes/class-blokbay-pmpro-connect.php:454
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay tidak menerima kunci rahasia yang tersimpan (sudah diganti atau salah ketik): pembayaran tidak bisa dibuat."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-pmpro-connect.php:454 includes/class-blokbay-pmpro-connect.php:482 includes/class-blokbay-pmpro-connect.php:485 includes/class-blokbay-pmpro-connect.php:569
+msgid "Connect again"
+msgstr "Hubungkan lagi"
+
+#: includes/class-blokbay-pmpro-connect.php:456
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "Blokbay tidak dapat dihubungi saat ini, jadi status tidak bisa ditampilkan. Muat ulang halaman ini dalam satu menit."
+
+#: includes/class-blokbay-pmpro-connect.php:460
+msgid "Connected: the API keys are valid."
+msgstr "Terhubung: kunci API valid."
+
+#. translators: %s: list of coins, for example "USDT, USDC, ETH".
+#: includes/class-blokbay-pmpro-connect.php:471
+#, php-format
+msgid "Wallet set: your customers can pay with %s."
+msgstr "Wallet sudah diatur: pelangganmu bisa membayar dengan %s."
+
+#: includes/class-blokbay-pmpro-connect.php:473
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "Belum ada alamat wallet: pelanggan tidak bisa membayar sampai kamu menambahkan alamat tempat kamu ingin dibayar."
+
+#: includes/class-blokbay-pmpro-connect.php:473
+msgid "Add your wallet"
+msgstr "Tambahkan wallet-mu"
+
+#: includes/class-blokbay-pmpro-connect.php:482
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "Notifikasi pembayaran belum diatur: Blokbay tidak mengetahui alamat situs ini, jadi pembayaran baru dikonfirmasi saat pelanggan kembali."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-pmpro-connect.php:485
+#, php-format
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "Notifikasi pembayaran dikirim ke situs lain (%s), bukan ke situs ini."
+
+#. translators: %s: date and time.
+#: includes/class-blokbay-pmpro-connect.php:488
+#, php-format
+msgid "Payment notifications work: last event received on %s."
+msgstr "Notifikasi pembayaran berfungsi: event terakhir diterima pada %s."
+
+#: includes/class-blokbay-pmpro-connect.php:490
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "Belum ada notifikasi pembayaran yang sampai ke situs ini. Kirim event uji dari dasbor Blokbay-mu lalu muat ulang halaman ini."
+
+#: includes/class-blokbay-pmpro-connect.php:490
+msgid "Send a test event"
+msgstr "Kirim event uji"
+
+#. translators: 1: amount, 2: currency, 3: date and time.
+#: includes/class-blokbay-pmpro-connect.php:498
+#, php-format
+msgid "Last payment received: %1$s %2$s on %3$s."
+msgstr "Pembayaran terakhir diterima: %1$s %2$s pada %3$s."
+
+#: includes/class-blokbay-pmpro-connect.php:500
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "Belum ada pembayaran diterima. Lakukan pembayaran uji sungguhan sebesar 1 USD dan lihat pembayaran itu tiba di wallet-mu."
+
+#: includes/class-blokbay-pmpro-connect.php:513
+msgid "Status"
+msgstr "Status"
+
+#: includes/class-blokbay-pmpro-connect.php:515
+msgid "Make a 1 USD test payment"
+msgstr "Lakukan pembayaran uji 1 USD"
+
+#: includes/class-blokbay-pmpro-connect.php:528
+msgid "Your site is connected to Blokbay: the keys and the payment notifications are set up."
+msgstr "Situsmu terhubung ke Blokbay: kunci dan notifikasi pembayaran sudah diatur."
+
+#: includes/class-blokbay-pmpro-connect.php:529
+msgid "Crypto payments are active and go straight to your wallet. We created your Blokbay account: check your inbox to open your dashboard."
+msgstr "Pembayaran kripto aktif dan langsung masuk ke wallet-mu. Kami sudah membuat akun Blokbay-mu: periksa kotak masuk untuk membuka dasbormu."
+
+#: includes/class-blokbay-pmpro-connect.php:530
+msgid "The connection was cancelled. Nothing was changed."
+msgstr "Koneksi dibatalkan. Tidak ada yang diubah."
+
+#: includes/class-blokbay-pmpro-connect.php:531
+msgid "The connection could not be verified (it expired or was started in another browser). Click the button again."
+msgstr "Koneksi tidak dapat diverifikasi (kedaluwarsa atau dimulai di browser lain). Klik tombolnya lagi."
+
+#: includes/class-blokbay-pmpro-connect.php:532
+msgid "Blokbay could not complete the connection. Try again in a minute, or paste your API keys in the advanced settings."
+msgstr "Blokbay tidak dapat menyelesaikan koneksi. Coba lagi dalam satu menit, atau tempel kunci API-mu di pengaturan lanjutan."
+
+#: includes/class-blokbay-pmpro-connect.php:533
+msgid "This email already has a Blokbay account. Use \"Connect with Blokbay\" to connect this site to it."
+msgstr "Email ini sudah punya akun Blokbay. Gunakan \"Connect with Blokbay\" untuk menghubungkan situs ini ke akun itu."
+
+#: includes/class-blokbay-pmpro-connect.php:534
+msgid "Too many activations from here right now. Use \"Connect with Blokbay\" instead, or try again later."
+msgstr "Terlalu banyak aktivasi dari sini saat ini. Gunakan \"Connect with Blokbay\", atau coba lagi nanti."
+
+#: includes/class-blokbay-pmpro-connect.php:535
+msgid "The wallet address is not valid: paste an EVM address (0x followed by 40 characters)."
+msgstr "Alamat wallet tidak valid: tempel alamat EVM (0x diikuti 40 karakter)."
+
+#: includes/class-blokbay-pmpro-connect.php:536
+msgid "Enter a valid email address."
+msgstr "Masukkan alamat email yang valid."
+
+#: includes/class-blokbay-pmpro-connect.php:537
+msgid "One-click activation needs a public https address for this site. Paste your API keys in the advanced settings instead."
+msgstr "Aktivasi satu klik memerlukan alamat https publik untuk situs ini. Tempel kunci API-mu di pengaturan lanjutan."
+
+#: includes/class-blokbay-pmpro-connect.php:559
+msgid "Connect with Blokbay"
+msgstr "Connect with Blokbay"
+
+#: includes/class-blokbay-pmpro-connect.php:563
+msgid "Connected to Blokbay"
+msgstr "Terhubung ke Blokbay"
+
+#. translators: %s: email address of the Blokbay account.
+#: includes/class-blokbay-pmpro-connect.php:566
+#, php-format
+msgid "Blokbay account: %s"
+msgstr "Akun Blokbay: %s"
+
+#: includes/class-blokbay-pmpro-connect.php:568
+msgid "Open the Blokbay dashboard"
+msgstr "Buka dasbor Blokbay"
+
+#: includes/class-blokbay-pmpro-connect.php:572
+msgid "Connect with Blokbay in one click"
+msgstr "Hubungkan ke Blokbay dengan satu klik"
+
+#: includes/class-blokbay-pmpro-connect.php:573
+msgid "Sign in to Blokbay (or create your account), confirm the wallet where you want to be paid and come back here: the keys and the payment notifications are set up for you. Nothing to copy."
+msgstr "Masuk ke Blokbay (atau buat akunmu), konfirmasi wallet tempat kamu ingin dibayar, lalu kembali ke sini: kunci dan notifikasi pembayaran diatur untukmu. Tidak ada yang perlu disalin."
+
+#: includes/class-blokbay-pmpro-connect.php:577
+msgid "Or start with just a wallet"
+msgstr "Atau mulai hanya dengan wallet"
+
+#: includes/class-blokbay-pmpro-connect.php:578
+msgid "Enter the wallet address where you want to be paid and your email. Payments work right away and go straight to that wallet; we create your Blokbay account and email you the link to your dashboard."
+msgstr "Masukkan alamat wallet tempat kamu ingin dibayar dan emailmu. Pembayaran langsung berfungsi dan masuk ke wallet itu; kami membuat akun Blokbay-mu dan mengirim tautan dasbor lewat email."
+
+#: includes/class-blokbay-pmpro-connect.php:579
+msgid "Wallet address (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+msgstr "Alamat wallet (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+
+#: includes/class-blokbay-pmpro-connect.php:581
+msgid "Email"
+msgstr "Email"
+
+#: includes/class-blokbay-pmpro-connect.php:583
+msgid "Activate"
+msgstr "Aktifkan"
+
+#: includes/class-blokbay-pmpro-connect.php:584
+msgid "Only the public address: Blokbay never asks for private keys or recovery phrases. Already have a Blokbay account? Use \"Connect with Blokbay\"."
+msgstr "Hanya alamat publik: Blokbay tidak pernah meminta private key atau frasa pemulihan. Sudah punya akun Blokbay? Gunakan \"Connect with Blokbay\"."
+
+#: includes/class-blokbay-pmpro-connect.php:585
+msgid "No wallet yet? Create one in 2 minutes."
+msgstr "Belum punya wallet? Buat dalam 2 menit."
+
+#: includes/class-blokbay-pmpro-connect.php:585
+msgid "Do not use the deposit address of an exchange: use a wallet whose keys you hold."
+msgstr "Jangan gunakan alamat deposit exchange: gunakan wallet yang kuncinya kamu pegang sendiri."
+
+#: includes/class-blokbay-pmpro-connect.php:585
+msgid "Which wallet to choose"
+msgstr "Wallet mana yang dipilih"
+
+#: includes/class-blokbay-pmpro-connect.php:662
+msgid "Advanced settings: API keys (for developers)"
+msgstr "Pengaturan lanjutan: kunci API (untuk developer)"
+
+#: includes/class-blokbay-pmpro-connect.php:671
+msgid "These fields are filled in automatically when you connect. Paste keys by hand only if you manage them yourself."
+msgstr "Kolom ini terisi otomatis saat kamu menghubungkan. Tempel kunci secara manual hanya jika kamu mengelolanya sendiri."
 
 #: includes/class-blokbay-pmpro-payments.php:137 includes/class-blokbay-pmpro-renewals.php:323
 msgid "Membership"
@@ -57,7 +252,7 @@ msgstr "Perpanjangan ini tidak dapat dibayar lagi. Silakan daftar ulang dari hal
 msgid "The crypto payment could not be created. Please try again in a moment."
 msgstr "Pembayaran kripto tidak dapat dibuat. Silakan coba lagi sebentar lagi."
 
-#: includes/class-blokbay-pmpro-payments.php:423
+#: includes/class-blokbay-pmpro-payments.php:424
 msgid "Blokbay: the crypto payment expired without being paid. The member can pay again with a new payment."
 msgstr "Blokbay: pembayaran kripto kedaluwarsa tanpa dibayar. Anggota dapat membayar lagi dengan pembayaran baru."
 
@@ -139,87 +334,87 @@ msgstr "Perpanjang keanggotaan %1$s Anda di %2$s"
 msgid "Your %1$s membership renews on %2$s."
 msgstr "Keanggotaan %1$s Anda diperpanjang pada %2$s."
 
-#: includes/class-blokbay-pmpro-settings.php:136
+#: includes/class-blokbay-pmpro-settings.php:167
 msgid "Accept USDT, USDC, ETH, BTC and SOL for your memberships. Each payment goes straight to your wallet: Blokbay never holds the funds. Fixed fee of 1% per payment, no monthly cost, no documents to send."
 msgstr "Terima USDT, USDC, ETH, BTC, dan SOL untuk keanggotaan Anda. Setiap pembayaran langsung masuk ke dompet Anda: Blokbay tidak pernah menyimpan dana. Biaya tetap 1% per pembayaran, tanpa biaya bulanan, tanpa dokumen yang harus dikirim."
 
 #. translators: %s: address of the Blokbay dashboard.
-#: includes/class-blokbay-pmpro-settings.php:141
+#: includes/class-blokbay-pmpro-settings.php:172
 #, php-format
 msgid "Create your keys in the Blokbay dashboard, \"Payments on your site\": %s"
 msgstr "Buat kunci Anda di dasbor Blokbay, \"Pembayaran di situs Anda\": %s"
 
-#: includes/class-blokbay-pmpro-settings.php:147
+#: includes/class-blokbay-pmpro-settings.php:178
 msgid "The currency of your memberships is not accepted by Blokbay. Choose USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED in the Paid Memberships Pro settings."
 msgstr "Mata uang keanggotaan Anda tidak diterima oleh Blokbay. Pilih USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD, atau AED di pengaturan Paid Memberships Pro."
 
-#: includes/class-blokbay-pmpro-settings.php:149
+#: includes/class-blokbay-pmpro-settings.php:180
 msgid "Blokbay keys"
 msgstr "Kunci Blokbay"
 
-#: includes/class-blokbay-pmpro-settings.php:152
+#: includes/class-blokbay-pmpro-settings.php:183
 msgid "Secret key"
 msgstr "Kunci rahasia"
 
-#: includes/class-blokbay-pmpro-settings.php:153 includes/class-blokbay-pmpro-settings.php:162
+#: includes/class-blokbay-pmpro-settings.php:184 includes/class-blokbay-pmpro-settings.php:193
 msgid "Saved. Leave empty to keep it."
 msgstr "Tersimpan. Biarkan kosong untuk mempertahankannya."
 
-#: includes/class-blokbay-pmpro-settings.php:156
+#: includes/class-blokbay-pmpro-settings.php:187
 msgid "Public key"
 msgstr "Kunci publik"
 
-#: includes/class-blokbay-pmpro-settings.php:158
+#: includes/class-blokbay-pmpro-settings.php:189
 msgid "Checked on every webhook."
 msgstr "Diperiksa pada setiap webhook."
 
-#: includes/class-blokbay-pmpro-settings.php:161
+#: includes/class-blokbay-pmpro-settings.php:192
 msgid "Webhook signing secret"
 msgstr "Rahasia tanda tangan webhook"
 
 #. translators: %s: webhook address of this site.
-#: includes/class-blokbay-pmpro-settings.php:167
+#: includes/class-blokbay-pmpro-settings.php:198
 #, php-format
 msgid "In Blokbay set the webhook URL to: %s"
 msgstr "Di Blokbay, atur URL webhook ke: %s"
 
-#: includes/class-blokbay-pmpro-settings.php:174
+#: includes/class-blokbay-pmpro-settings.php:205
 msgid "API address"
 msgstr "Alamat API"
 
-#: includes/class-blokbay-pmpro-settings.php:176
+#: includes/class-blokbay-pmpro-settings.php:207
 msgid "Leave as it is."
 msgstr "Biarkan seperti adanya."
 
-#: includes/class-blokbay-pmpro-settings.php:179
+#: includes/class-blokbay-pmpro-settings.php:210
 msgid "Renewals"
 msgstr "Perpanjangan"
 
-#: includes/class-blokbay-pmpro-settings.php:180
+#: includes/class-blokbay-pmpro-settings.php:211
 msgid "A crypto wallet cannot be charged automatically. Before each renewal date the member receives an email with a \"Pay now\" link; if the renewal is not paid by the end of the grace period, the membership expires."
 msgstr "Dompet kripto tidak dapat ditagih secara otomatis. Sebelum setiap tanggal perpanjangan, anggota menerima email berisi tautan \"Bayar sekarang\"; jika perpanjangan tidak dibayar hingga masa tenggang berakhir, keanggotaan berakhir."
 
-#: includes/class-blokbay-pmpro-settings.php:183
+#: includes/class-blokbay-pmpro-settings.php:214
 msgid "Send the payment link"
 msgstr "Kirim tautan pembayaran"
 
-#: includes/class-blokbay-pmpro-settings.php:185
+#: includes/class-blokbay-pmpro-settings.php:216
 msgid "days before the renewal date"
 msgstr "hari sebelum tanggal perpanjangan"
 
-#: includes/class-blokbay-pmpro-settings.php:188
+#: includes/class-blokbay-pmpro-settings.php:219
 msgid "Reminders"
 msgstr "Pengingat"
 
-#: includes/class-blokbay-pmpro-settings.php:190
+#: includes/class-blokbay-pmpro-settings.php:221
 msgid "Days after the renewal date, separated by commas. Example: 0,3 (on the renewal date and three days later)."
 msgstr "Hari setelah tanggal perpanjangan, dipisahkan koma. Contoh: 0,3 (pada tanggal perpanjangan dan tiga hari kemudian)."
 
-#: includes/class-blokbay-pmpro-settings.php:193
+#: includes/class-blokbay-pmpro-settings.php:224
 msgid "Grace period"
 msgstr "Masa tenggang"
 
-#: includes/class-blokbay-pmpro-settings.php:195
+#: includes/class-blokbay-pmpro-settings.php:226
 msgid "days after the renewal date, then the membership expires"
 msgstr "hari setelah tanggal perpanjangan, lalu keanggotaan berakhir"
 

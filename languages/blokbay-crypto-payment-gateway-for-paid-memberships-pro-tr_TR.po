@@ -13,13 +13,208 @@ msgstr ""
 "X-Domain: blokbay-crypto-payment-gateway-for-paid-memberships-pro\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:60
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:77
 msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro needs the Paid Memberships Pro plugin. Install and activate it to accept crypto payments for your memberships."
 msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro, Paid Memberships Pro eklentisini gerektirir. Üyelikleriniz için kripto ödeme almak üzere eklentiyi kurup etkinleştirin."
 
-#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:89 includes/class-pmprogateway-blokbay.php:79
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:106 includes/class-pmprogateway-blokbay.php:79
 msgid "Settings"
 msgstr "Ayarlar"
+
+#: includes/class-blokbay-pmpro-connect.php:176
+msgid "Sorry, you are not allowed to do that."
+msgstr "Üzgünüz, bunu yapma iznin yok."
+
+#: includes/class-blokbay-pmpro-connect.php:430
+msgid "OK:"
+msgstr "Tamam:"
+
+#: includes/class-blokbay-pmpro-connect.php:430
+msgid "To do:"
+msgstr "Yapılacak:"
+
+#: includes/class-blokbay-pmpro-connect.php:454
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay kayıtlı gizli anahtarı kabul etmiyor (değiştirilmiş veya yanlış yazılmış): ödeme oluşturulamıyor."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-pmpro-connect.php:454 includes/class-blokbay-pmpro-connect.php:482 includes/class-blokbay-pmpro-connect.php:485 includes/class-blokbay-pmpro-connect.php:569
+msgid "Connect again"
+msgstr "Yeniden bağla"
+
+#: includes/class-blokbay-pmpro-connect.php:456
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "Şu anda Blokbay'e ulaşılamıyor, bu yüzden durum gösterilemiyor. Bu sayfayı bir dakika sonra yenile."
+
+#: includes/class-blokbay-pmpro-connect.php:460
+msgid "Connected: the API keys are valid."
+msgstr "Bağlı: API anahtarları geçerli."
+
+#. translators: %s: list of coins, for example "USDT, USDC, ETH".
+#: includes/class-blokbay-pmpro-connect.php:471
+#, php-format
+msgid "Wallet set: your customers can pay with %s."
+msgstr "Cüzdan ayarlı: müşterilerin %s ile ödeyebilir."
+
+#: includes/class-blokbay-pmpro-connect.php:473
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "Henüz cüzdan adresi yok: ödeme almak istediğin adresi ekleyene kadar müşteriler ödeme yapamaz."
+
+#: includes/class-blokbay-pmpro-connect.php:473
+msgid "Add your wallet"
+msgstr "Cüzdanını ekle"
+
+#: includes/class-blokbay-pmpro-connect.php:482
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "Ödeme bildirimleri ayarlı değil: Blokbay bu sitenin adresini bilmiyor, bu yüzden ödemeler yalnızca müşteri geri döndüğünde onaylanır."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-pmpro-connect.php:485
+#, php-format
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "Ödeme bildirimleri bu siteye değil, başka bir siteye (%s) gidiyor."
+
+#. translators: %s: date and time.
+#: includes/class-blokbay-pmpro-connect.php:488
+#, php-format
+msgid "Payment notifications work: last event received on %s."
+msgstr "Ödeme bildirimleri çalışıyor: son olay %s tarihinde alındı."
+
+#: includes/class-blokbay-pmpro-connect.php:490
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "Bu siteye henüz hiçbir ödeme bildirimi ulaşmadı. Blokbay panelinden bir test olayı gönder ve bu sayfayı yenile."
+
+#: includes/class-blokbay-pmpro-connect.php:490
+msgid "Send a test event"
+msgstr "Test olayı gönder"
+
+#. translators: 1: amount, 2: currency, 3: date and time.
+#: includes/class-blokbay-pmpro-connect.php:498
+#, php-format
+msgid "Last payment received: %1$s %2$s on %3$s."
+msgstr "Son alınan ödeme: %1$s %2$s, %3$s."
+
+#: includes/class-blokbay-pmpro-connect.php:500
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "Henüz ödeme alınmadı. 1 USD tutarında gerçek bir test ödemesi yap ve cüzdanına ulaşmasını izle."
+
+#: includes/class-blokbay-pmpro-connect.php:513
+msgid "Status"
+msgstr "Durum"
+
+#: includes/class-blokbay-pmpro-connect.php:515
+msgid "Make a 1 USD test payment"
+msgstr "1 USD tutarında test ödemesi yap"
+
+#: includes/class-blokbay-pmpro-connect.php:528
+msgid "Your site is connected to Blokbay: the keys and the payment notifications are set up."
+msgstr "Siten Blokbay'e bağlandı: anahtarlar ve ödeme bildirimleri ayarlandı."
+
+#: includes/class-blokbay-pmpro-connect.php:529
+msgid "Crypto payments are active and go straight to your wallet. We created your Blokbay account: check your inbox to open your dashboard."
+msgstr "Kripto ödemeler etkin ve doğrudan cüzdanına gidiyor. Blokbay hesabını oluşturduk: panelini açmak için gelen kutunu kontrol et."
+
+#: includes/class-blokbay-pmpro-connect.php:530
+msgid "The connection was cancelled. Nothing was changed."
+msgstr "Bağlantı iptal edildi. Hiçbir şey değişmedi."
+
+#: includes/class-blokbay-pmpro-connect.php:531
+msgid "The connection could not be verified (it expired or was started in another browser). Click the button again."
+msgstr "Bağlantı doğrulanamadı (süresi doldu veya başka bir tarayıcıda başlatıldı). Düğmeye tekrar bas."
+
+#: includes/class-blokbay-pmpro-connect.php:532
+msgid "Blokbay could not complete the connection. Try again in a minute, or paste your API keys in the advanced settings."
+msgstr "Blokbay bağlantıyı tamamlayamadı. Bir dakika sonra tekrar dene veya API anahtarlarını gelişmiş ayarlara yapıştır."
+
+#: includes/class-blokbay-pmpro-connect.php:533
+msgid "This email already has a Blokbay account. Use \"Connect with Blokbay\" to connect this site to it."
+msgstr "Bu e-postanın zaten bir Blokbay hesabı var. Bu siteyi ona bağlamak için \"Connect with Blokbay\" seçeneğini kullan."
+
+#: includes/class-blokbay-pmpro-connect.php:534
+msgid "Too many activations from here right now. Use \"Connect with Blokbay\" instead, or try again later."
+msgstr "Şu anda buradan çok fazla etkinleştirme yapıldı. Bunun yerine \"Connect with Blokbay\" seçeneğini kullan veya daha sonra tekrar dene."
+
+#: includes/class-blokbay-pmpro-connect.php:535
+msgid "The wallet address is not valid: paste an EVM address (0x followed by 40 characters)."
+msgstr "Cüzdan adresi geçerli değil: bir EVM adresi yapıştır (0x ve ardından 40 karakter)."
+
+#: includes/class-blokbay-pmpro-connect.php:536
+msgid "Enter a valid email address."
+msgstr "Geçerli bir e-posta adresi gir."
+
+#: includes/class-blokbay-pmpro-connect.php:537
+msgid "One-click activation needs a public https address for this site. Paste your API keys in the advanced settings instead."
+msgstr "Tek tıkla etkinleştirme için bu sitenin herkese açık bir https adresi olmalı. Bunun yerine API anahtarlarını gelişmiş ayarlara yapıştır."
+
+#: includes/class-blokbay-pmpro-connect.php:559
+msgid "Connect with Blokbay"
+msgstr "Connect with Blokbay"
+
+#: includes/class-blokbay-pmpro-connect.php:563
+msgid "Connected to Blokbay"
+msgstr "Blokbay'e bağlı"
+
+#. translators: %s: email address of the Blokbay account.
+#: includes/class-blokbay-pmpro-connect.php:566
+#, php-format
+msgid "Blokbay account: %s"
+msgstr "Blokbay hesabı: %s"
+
+#: includes/class-blokbay-pmpro-connect.php:568
+msgid "Open the Blokbay dashboard"
+msgstr "Blokbay panelini aç"
+
+#: includes/class-blokbay-pmpro-connect.php:572
+msgid "Connect with Blokbay in one click"
+msgstr "Tek tıkla Blokbay'e bağlan"
+
+#: includes/class-blokbay-pmpro-connect.php:573
+msgid "Sign in to Blokbay (or create your account), confirm the wallet where you want to be paid and come back here: the keys and the payment notifications are set up for you. Nothing to copy."
+msgstr "Blokbay'e giriş yap (veya hesabını oluştur), ödeme almak istediğin cüzdanı onayla ve buraya dön: anahtarlar ve ödeme bildirimleri senin için ayarlanır. Kopyalanacak bir şey yok."
+
+#: includes/class-blokbay-pmpro-connect.php:577
+msgid "Or start with just a wallet"
+msgstr "Ya da yalnızca bir cüzdanla başla"
+
+#: includes/class-blokbay-pmpro-connect.php:578
+msgid "Enter the wallet address where you want to be paid and your email. Payments work right away and go straight to that wallet; we create your Blokbay account and email you the link to your dashboard."
+msgstr "Ödeme almak istediğin cüzdan adresini ve e-postanı gir. Ödemeler hemen çalışır ve doğrudan o cüzdana gider; Blokbay hesabını oluşturur ve panel bağlantısını e-postayla göndeririz."
+
+#: includes/class-blokbay-pmpro-connect.php:579
+msgid "Wallet address (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+msgstr "Cüzdan adresi (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+
+#: includes/class-blokbay-pmpro-connect.php:581
+msgid "Email"
+msgstr "E-posta"
+
+#: includes/class-blokbay-pmpro-connect.php:583
+msgid "Activate"
+msgstr "Etkinleştir"
+
+#: includes/class-blokbay-pmpro-connect.php:584
+msgid "Only the public address: Blokbay never asks for private keys or recovery phrases. Already have a Blokbay account? Use \"Connect with Blokbay\"."
+msgstr "Yalnızca açık adres: Blokbay asla özel anahtar veya kurtarma ifadesi istemez. Zaten bir Blokbay hesabın var mı? \"Connect with Blokbay\" seçeneğini kullan."
+
+#: includes/class-blokbay-pmpro-connect.php:585
+msgid "No wallet yet? Create one in 2 minutes."
+msgstr "Henüz cüzdanın yok mu? 2 dakikada oluştur."
+
+#: includes/class-blokbay-pmpro-connect.php:585
+msgid "Do not use the deposit address of an exchange: use a wallet whose keys you hold."
+msgstr "Bir borsanın yatırma adresini kullanma: anahtarları sende olan bir cüzdan kullan."
+
+#: includes/class-blokbay-pmpro-connect.php:585
+msgid "Which wallet to choose"
+msgstr "Hangi cüzdanı seçmeli"
+
+#: includes/class-blokbay-pmpro-connect.php:662
+msgid "Advanced settings: API keys (for developers)"
+msgstr "Gelişmiş ayarlar: API anahtarları (geliştiriciler için)"
+
+#: includes/class-blokbay-pmpro-connect.php:671
+msgid "These fields are filled in automatically when you connect. Paste keys by hand only if you manage them yourself."
+msgstr "Bu alanlar bağlandığında otomatik olarak doldurulur. Anahtarları yalnızca kendin yönetiyorsan elle yapıştır."
 
 #: includes/class-blokbay-pmpro-payments.php:137 includes/class-blokbay-pmpro-renewals.php:323
 msgid "Membership"
@@ -57,7 +252,7 @@ msgstr "Bu yenileme artık ödenemez. Lütfen üyelik sayfasından yeniden kaydo
 msgid "The crypto payment could not be created. Please try again in a moment."
 msgstr "Kripto ödemesi oluşturulamadı. Lütfen biraz sonra tekrar deneyin."
 
-#: includes/class-blokbay-pmpro-payments.php:423
+#: includes/class-blokbay-pmpro-payments.php:424
 msgid "Blokbay: the crypto payment expired without being paid. The member can pay again with a new payment."
 msgstr "Blokbay: kripto ödemesi ödenmeden süresi doldu. Üye yeni bir ödemeyle tekrar ödeyebilir."
 
@@ -139,87 +334,87 @@ msgstr "%2$s üzerindeki %1$s üyeliğinizi yenileyin"
 msgid "Your %1$s membership renews on %2$s."
 msgstr "%1$s üyeliğiniz %2$s tarihinde yenilenir."
 
-#: includes/class-blokbay-pmpro-settings.php:136
+#: includes/class-blokbay-pmpro-settings.php:167
 msgid "Accept USDT, USDC, ETH, BTC and SOL for your memberships. Each payment goes straight to your wallet: Blokbay never holds the funds. Fixed fee of 1% per payment, no monthly cost, no documents to send."
 msgstr "Üyelikleriniz için USDT, USDC, ETH, BTC ve SOL kabul edin. Her ödeme doğrudan cüzdanınıza gelir: Blokbay fonları asla tutmaz. Ödeme başına sabit %1 ücret, aylık ücret yok, gönderilecek belge yok."
 
 #. translators: %s: address of the Blokbay dashboard.
-#: includes/class-blokbay-pmpro-settings.php:141
+#: includes/class-blokbay-pmpro-settings.php:172
 #, php-format
 msgid "Create your keys in the Blokbay dashboard, \"Payments on your site\": %s"
 msgstr "Anahtarlarınızı Blokbay panelinde, \"Sitenizdeki ödemeler\" bölümünde oluşturun: %s"
 
-#: includes/class-blokbay-pmpro-settings.php:147
+#: includes/class-blokbay-pmpro-settings.php:178
 msgid "The currency of your memberships is not accepted by Blokbay. Choose USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED in the Paid Memberships Pro settings."
 msgstr "Üyeliklerinizin para birimi Blokbay tarafından kabul edilmiyor. Paid Memberships Pro ayarlarında USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD veya AED seçin."
 
-#: includes/class-blokbay-pmpro-settings.php:149
+#: includes/class-blokbay-pmpro-settings.php:180
 msgid "Blokbay keys"
 msgstr "Blokbay anahtarları"
 
-#: includes/class-blokbay-pmpro-settings.php:152
+#: includes/class-blokbay-pmpro-settings.php:183
 msgid "Secret key"
 msgstr "Gizli anahtar"
 
-#: includes/class-blokbay-pmpro-settings.php:153 includes/class-blokbay-pmpro-settings.php:162
+#: includes/class-blokbay-pmpro-settings.php:184 includes/class-blokbay-pmpro-settings.php:193
 msgid "Saved. Leave empty to keep it."
 msgstr "Kaydedildi. Korumak için boş bırakın."
 
-#: includes/class-blokbay-pmpro-settings.php:156
+#: includes/class-blokbay-pmpro-settings.php:187
 msgid "Public key"
 msgstr "Açık anahtar"
 
-#: includes/class-blokbay-pmpro-settings.php:158
+#: includes/class-blokbay-pmpro-settings.php:189
 msgid "Checked on every webhook."
 msgstr "Her webhook'ta kontrol edilir."
 
-#: includes/class-blokbay-pmpro-settings.php:161
+#: includes/class-blokbay-pmpro-settings.php:192
 msgid "Webhook signing secret"
 msgstr "Webhook imza sırrı"
 
 #. translators: %s: webhook address of this site.
-#: includes/class-blokbay-pmpro-settings.php:167
+#: includes/class-blokbay-pmpro-settings.php:198
 #, php-format
 msgid "In Blokbay set the webhook URL to: %s"
 msgstr "Blokbay'de webhook URL'sini şu şekilde ayarlayın: %s"
 
-#: includes/class-blokbay-pmpro-settings.php:174
+#: includes/class-blokbay-pmpro-settings.php:205
 msgid "API address"
 msgstr "API adresi"
 
-#: includes/class-blokbay-pmpro-settings.php:176
+#: includes/class-blokbay-pmpro-settings.php:207
 msgid "Leave as it is."
 msgstr "Olduğu gibi bırakın."
 
-#: includes/class-blokbay-pmpro-settings.php:179
+#: includes/class-blokbay-pmpro-settings.php:210
 msgid "Renewals"
 msgstr "Yenilemeler"
 
-#: includes/class-blokbay-pmpro-settings.php:180
+#: includes/class-blokbay-pmpro-settings.php:211
 msgid "A crypto wallet cannot be charged automatically. Before each renewal date the member receives an email with a \"Pay now\" link; if the renewal is not paid by the end of the grace period, the membership expires."
 msgstr "Bir kripto cüzdanından otomatik ödeme alınamaz. Her yenileme tarihinden önce üyeye \"Şimdi öde\" bağlantılı bir e-posta gönderilir; yenileme ek süre bitene kadar ödenmezse üyelik sona erer."
 
-#: includes/class-blokbay-pmpro-settings.php:183
+#: includes/class-blokbay-pmpro-settings.php:214
 msgid "Send the payment link"
 msgstr "Ödeme bağlantısını gönder"
 
-#: includes/class-blokbay-pmpro-settings.php:185
+#: includes/class-blokbay-pmpro-settings.php:216
 msgid "days before the renewal date"
 msgstr "gün önce (yenileme tarihinden)"
 
-#: includes/class-blokbay-pmpro-settings.php:188
+#: includes/class-blokbay-pmpro-settings.php:219
 msgid "Reminders"
 msgstr "Hatırlatmalar"
 
-#: includes/class-blokbay-pmpro-settings.php:190
+#: includes/class-blokbay-pmpro-settings.php:221
 msgid "Days after the renewal date, separated by commas. Example: 0,3 (on the renewal date and three days later)."
 msgstr "Yenileme tarihinden sonraki günler, virgülle ayrılmış. Örnek: 0,3 (yenileme günü ve üç gün sonra)."
 
-#: includes/class-blokbay-pmpro-settings.php:193
+#: includes/class-blokbay-pmpro-settings.php:224
 msgid "Grace period"
 msgstr "Ek süre"
 
-#: includes/class-blokbay-pmpro-settings.php:195
+#: includes/class-blokbay-pmpro-settings.php:226
 msgid "days after the renewal date, then the membership expires"
 msgstr "gün sonra (yenileme tarihinden), ardından üyelik sona erer"
 

@@ -123,7 +123,7 @@ class PMProGateway_blokbay extends PMProGateway { // phpcs:ignore WordPress.Nami
 					<?php esc_html_e( 'Pay with crypto', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' ); ?>
 				</h2>
 				<div class="<?php echo esc_attr( pmpro_get_element_class( 'pmpro_card_content' ) ); ?>">
-					<p><?php esc_html_e( 'After you press the button you choose the coin (USDT, USDC, ETH, BTC or SOL) and pay from your wallet or exchange, then you come back here.', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' ); ?></p>
+					<p><?php echo esc_html( Blokbay_PMPro_Connect::only_my_coins( __( 'After you press the button you choose the coin (USDT, USDC, ETH, BTC or SOL) and pay from your wallet or exchange, then you come back here.', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' ) ) ); ?></p>
 					<?php if ( pmpro_isLevelRecurring( $pmpro_level ) ) : ?>
 						<p><?php esc_html_e( 'Renewals are never charged automatically: before each renewal you receive an email with a "Pay now" link.', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' ); ?></p>
 					<?php endif; ?>

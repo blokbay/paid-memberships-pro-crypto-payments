@@ -13,13 +13,208 @@ msgstr ""
 "X-Domain: blokbay-crypto-payment-gateway-for-paid-memberships-pro\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:60
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:77
 msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro needs the Paid Memberships Pro plugin. Install and activate it to accept crypto payments for your memberships."
 msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro には Paid Memberships Pro プラグインが必要です。インストールして有効化すると、会員権の暗号資産決済を受け付けられます。"
 
-#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:89 includes/class-pmprogateway-blokbay.php:79
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:106 includes/class-pmprogateway-blokbay.php:79
 msgid "Settings"
 msgstr "設定"
+
+#: includes/class-blokbay-pmpro-connect.php:176
+msgid "Sorry, you are not allowed to do that."
+msgstr "申し訳ありませんが、この操作を行う権限がありません。"
+
+#: includes/class-blokbay-pmpro-connect.php:430
+msgid "OK:"
+msgstr "OK："
+
+#: includes/class-blokbay-pmpro-connect.php:430
+msgid "To do:"
+msgstr "要対応："
+
+#: includes/class-blokbay-pmpro-connect.php:454
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "保存されているシークレットキーを Blokbay が受け付けません（置き換えられたか、入力に誤りがあります）。支払いを作成できません。"
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-pmpro-connect.php:454 includes/class-blokbay-pmpro-connect.php:482 includes/class-blokbay-pmpro-connect.php:485 includes/class-blokbay-pmpro-connect.php:569
+msgid "Connect again"
+msgstr "再接続"
+
+#: includes/class-blokbay-pmpro-connect.php:456
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "現在 Blokbay に接続できないため、ステータスを表示できません。1 分後にこのページを再読み込みしてください。"
+
+#: includes/class-blokbay-pmpro-connect.php:460
+msgid "Connected: the API keys are valid."
+msgstr "接続済み：API キーは有効です。"
+
+#. translators: %s: list of coins, for example "USDT, USDC, ETH".
+#: includes/class-blokbay-pmpro-connect.php:471
+#, php-format
+msgid "Wallet set: your customers can pay with %s."
+msgstr "ウォレット設定済み：お客様は %s で支払えます。"
+
+#: includes/class-blokbay-pmpro-connect.php:473
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "ウォレットアドレスが未設定です。受取先アドレスを追加するまで、お客様は支払えません。"
+
+#: includes/class-blokbay-pmpro-connect.php:473
+msgid "Add your wallet"
+msgstr "ウォレットを追加"
+
+#: includes/class-blokbay-pmpro-connect.php:482
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "支払い通知が設定されていません。Blokbay がこのサイトのアドレスを把握していないため、支払いはお客様が戻ったときにのみ確認されます。"
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-pmpro-connect.php:485
+#, php-format
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "支払い通知はこのサイトではなく、別のサイト（%s）に送られています。"
+
+#. translators: %s: date and time.
+#: includes/class-blokbay-pmpro-connect.php:488
+#, php-format
+msgid "Payment notifications work: last event received on %s."
+msgstr "支払い通知は正常です：最後のイベント受信日時 %s。"
+
+#: includes/class-blokbay-pmpro-connect.php:490
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "このサイトにはまだ支払い通知が届いていません。Blokbay ダッシュボードからテストイベントを送信し、このページを再読み込みしてください。"
+
+#: includes/class-blokbay-pmpro-connect.php:490
+msgid "Send a test event"
+msgstr "テストイベントを送信"
+
+#. translators: 1: amount, 2: currency, 3: date and time.
+#: includes/class-blokbay-pmpro-connect.php:498
+#, php-format
+msgid "Last payment received: %1$s %2$s on %3$s."
+msgstr "最後に受け取った支払い：%1$s %2$s（%3$s）。"
+
+#: includes/class-blokbay-pmpro-connect.php:500
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "まだ支払いを受け取っていません。1 USD の実際のテスト支払いを行い、ウォレットに届くのを確認してください。"
+
+#: includes/class-blokbay-pmpro-connect.php:513
+msgid "Status"
+msgstr "ステータス"
+
+#: includes/class-blokbay-pmpro-connect.php:515
+msgid "Make a 1 USD test payment"
+msgstr "1 USD のテスト支払いを行う"
+
+#: includes/class-blokbay-pmpro-connect.php:528
+msgid "Your site is connected to Blokbay: the keys and the payment notifications are set up."
+msgstr "サイトが Blokbay に接続されました。キーと支払い通知は設定済みです。"
+
+#: includes/class-blokbay-pmpro-connect.php:529
+msgid "Crypto payments are active and go straight to your wallet. We created your Blokbay account: check your inbox to open your dashboard."
+msgstr "暗号資産の支払いが有効になり、ウォレットに直接届きます。Blokbay アカウントを作成しました。受信トレイを確認してダッシュボードを開いてください。"
+
+#: includes/class-blokbay-pmpro-connect.php:530
+msgid "The connection was cancelled. Nothing was changed."
+msgstr "接続はキャンセルされました。変更はありません。"
+
+#: includes/class-blokbay-pmpro-connect.php:531
+msgid "The connection could not be verified (it expired or was started in another browser). Click the button again."
+msgstr "接続を確認できませんでした（期限切れか、別のブラウザで開始されました）。もう一度ボタンを押してください。"
+
+#: includes/class-blokbay-pmpro-connect.php:532
+msgid "Blokbay could not complete the connection. Try again in a minute, or paste your API keys in the advanced settings."
+msgstr "Blokbay が接続を完了できませんでした。1 分後にもう一度試すか、詳細設定に API キーを貼り付けてください。"
+
+#: includes/class-blokbay-pmpro-connect.php:533
+msgid "This email already has a Blokbay account. Use \"Connect with Blokbay\" to connect this site to it."
+msgstr "このメールアドレスにはすでに Blokbay アカウントがあります。「Connect with Blokbay」でこのサイトを接続してください。"
+
+#: includes/class-blokbay-pmpro-connect.php:534
+msgid "Too many activations from here right now. Use \"Connect with Blokbay\" instead, or try again later."
+msgstr "現在、ここからの有効化が多すぎます。「Connect with Blokbay」を使うか、後でもう一度お試しください。"
+
+#: includes/class-blokbay-pmpro-connect.php:535
+msgid "The wallet address is not valid: paste an EVM address (0x followed by 40 characters)."
+msgstr "ウォレットアドレスが無効です。EVM アドレス（0x に続く 40 文字）を貼り付けてください。"
+
+#: includes/class-blokbay-pmpro-connect.php:536
+msgid "Enter a valid email address."
+msgstr "有効なメールアドレスを入力してください。"
+
+#: includes/class-blokbay-pmpro-connect.php:537
+msgid "One-click activation needs a public https address for this site. Paste your API keys in the advanced settings instead."
+msgstr "ワンクリック有効化には、このサイトの公開 https アドレスが必要です。代わりに詳細設定に API キーを貼り付けてください。"
+
+#: includes/class-blokbay-pmpro-connect.php:559
+msgid "Connect with Blokbay"
+msgstr "Connect with Blokbay"
+
+#: includes/class-blokbay-pmpro-connect.php:563
+msgid "Connected to Blokbay"
+msgstr "Blokbay に接続済み"
+
+#. translators: %s: email address of the Blokbay account.
+#: includes/class-blokbay-pmpro-connect.php:566
+#, php-format
+msgid "Blokbay account: %s"
+msgstr "Blokbay アカウント：%s"
+
+#: includes/class-blokbay-pmpro-connect.php:568
+msgid "Open the Blokbay dashboard"
+msgstr "Blokbay ダッシュボードを開く"
+
+#: includes/class-blokbay-pmpro-connect.php:572
+msgid "Connect with Blokbay in one click"
+msgstr "ワンクリックで Blokbay に接続"
+
+#: includes/class-blokbay-pmpro-connect.php:573
+msgid "Sign in to Blokbay (or create your account), confirm the wallet where you want to be paid and come back here: the keys and the payment notifications are set up for you. Nothing to copy."
+msgstr "Blokbay にログイン（またはアカウントを作成）し、受取先のウォレットを確認してここに戻ります。キーと支払い通知は自動で設定されます。コピーは不要です。"
+
+#: includes/class-blokbay-pmpro-connect.php:577
+msgid "Or start with just a wallet"
+msgstr "またはウォレットだけで始める"
+
+#: includes/class-blokbay-pmpro-connect.php:578
+msgid "Enter the wallet address where you want to be paid and your email. Payments work right away and go straight to that wallet; we create your Blokbay account and email you the link to your dashboard."
+msgstr "受取先のウォレットアドレスとメールアドレスを入力してください。支払いはすぐに利用でき、そのウォレットに直接届きます。Blokbay アカウントを作成し、ダッシュボードへのリンクをメールでお送りします。"
+
+#: includes/class-blokbay-pmpro-connect.php:579
+msgid "Wallet address (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+msgstr "ウォレットアドレス（EVM：Ethereum、Polygon、BNB Chain、Base、Arbitrum）"
+
+#: includes/class-blokbay-pmpro-connect.php:581
+msgid "Email"
+msgstr "メールアドレス"
+
+#: includes/class-blokbay-pmpro-connect.php:583
+msgid "Activate"
+msgstr "有効化"
+
+#: includes/class-blokbay-pmpro-connect.php:584
+msgid "Only the public address: Blokbay never asks for private keys or recovery phrases. Already have a Blokbay account? Use \"Connect with Blokbay\"."
+msgstr "公開アドレスのみ：Blokbay が秘密鍵やリカバリーフレーズを尋ねることはありません。すでに Blokbay アカウントをお持ちですか？「Connect with Blokbay」を使ってください。"
+
+#: includes/class-blokbay-pmpro-connect.php:585
+msgid "No wallet yet? Create one in 2 minutes."
+msgstr "ウォレットをお持ちでないですか？2 分で作成できます。"
+
+#: includes/class-blokbay-pmpro-connect.php:585
+msgid "Do not use the deposit address of an exchange: use a wallet whose keys you hold."
+msgstr "取引所の入金アドレスは使わず、自分で鍵を管理するウォレットを使ってください。"
+
+#: includes/class-blokbay-pmpro-connect.php:585
+msgid "Which wallet to choose"
+msgstr "ウォレットの選び方"
+
+#: includes/class-blokbay-pmpro-connect.php:662
+msgid "Advanced settings: API keys (for developers)"
+msgstr "詳細設定：API キー（開発者向け）"
+
+#: includes/class-blokbay-pmpro-connect.php:671
+msgid "These fields are filled in automatically when you connect. Paste keys by hand only if you manage them yourself."
+msgstr "これらの項目は接続時に自動で入力されます。キーを自分で管理する場合のみ、手動で貼り付けてください。"
 
 #: includes/class-blokbay-pmpro-payments.php:137 includes/class-blokbay-pmpro-renewals.php:323
 msgid "Membership"
@@ -57,7 +252,7 @@ msgstr "この更新はもう支払えません。会員ページからもう一
 msgid "The crypto payment could not be created. Please try again in a moment."
 msgstr "暗号資産での支払いを作成できませんでした。しばらくしてからもう一度お試しください。"
 
-#: includes/class-blokbay-pmpro-payments.php:423
+#: includes/class-blokbay-pmpro-payments.php:424
 msgid "Blokbay: the crypto payment expired without being paid. The member can pay again with a new payment."
 msgstr "Blokbay：暗号資産での支払いは未払いのまま期限切れになりました。会員は新しい支払いで再度支払えます。"
 
@@ -139,87 +334,87 @@ msgstr "%2$s の %1$s 会員権を更新してください"
 msgid "Your %1$s membership renews on %2$s."
 msgstr "%1$s 会員権の更新日は %2$s です。"
 
-#: includes/class-blokbay-pmpro-settings.php:136
+#: includes/class-blokbay-pmpro-settings.php:167
 msgid "Accept USDT, USDC, ETH, BTC and SOL for your memberships. Each payment goes straight to your wallet: Blokbay never holds the funds. Fixed fee of 1% per payment, no monthly cost, no documents to send."
 msgstr "会員権の支払いに USDT、USDC、ETH、BTC、SOL を受け付けましょう。各支払いはあなたのウォレットに直接届きます。Blokbay が資金を預かることはありません。手数料は 1 回の支払いにつき一律 1%、月額費用なし、書類の提出も不要です。"
 
 #. translators: %s: address of the Blokbay dashboard.
-#: includes/class-blokbay-pmpro-settings.php:141
+#: includes/class-blokbay-pmpro-settings.php:172
 #, php-format
 msgid "Create your keys in the Blokbay dashboard, \"Payments on your site\": %s"
 msgstr "Blokbay ダッシュボードの「サイトでの支払い」でキーを作成してください：%s"
 
-#: includes/class-blokbay-pmpro-settings.php:147
+#: includes/class-blokbay-pmpro-settings.php:178
 msgid "The currency of your memberships is not accepted by Blokbay. Choose USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED in the Paid Memberships Pro settings."
 msgstr "会員権の通貨は Blokbay で利用できません。Paid Memberships Pro の設定で USD、EUR、GBP、CHF、JPY、CAD、AUD、SGD、HKD、AED のいずれかを選択してください。"
 
-#: includes/class-blokbay-pmpro-settings.php:149
+#: includes/class-blokbay-pmpro-settings.php:180
 msgid "Blokbay keys"
 msgstr "Blokbay のキー"
 
-#: includes/class-blokbay-pmpro-settings.php:152
+#: includes/class-blokbay-pmpro-settings.php:183
 msgid "Secret key"
 msgstr "シークレットキー"
 
-#: includes/class-blokbay-pmpro-settings.php:153 includes/class-blokbay-pmpro-settings.php:162
+#: includes/class-blokbay-pmpro-settings.php:184 includes/class-blokbay-pmpro-settings.php:193
 msgid "Saved. Leave empty to keep it."
 msgstr "保存済み。変更しない場合は空のままにしてください。"
 
-#: includes/class-blokbay-pmpro-settings.php:156
+#: includes/class-blokbay-pmpro-settings.php:187
 msgid "Public key"
 msgstr "公開キー"
 
-#: includes/class-blokbay-pmpro-settings.php:158
+#: includes/class-blokbay-pmpro-settings.php:189
 msgid "Checked on every webhook."
 msgstr "Webhook のたびに確認されます。"
 
-#: includes/class-blokbay-pmpro-settings.php:161
+#: includes/class-blokbay-pmpro-settings.php:192
 msgid "Webhook signing secret"
 msgstr "Webhook 署名シークレット"
 
 #. translators: %s: webhook address of this site.
-#: includes/class-blokbay-pmpro-settings.php:167
+#: includes/class-blokbay-pmpro-settings.php:198
 #, php-format
 msgid "In Blokbay set the webhook URL to: %s"
 msgstr "Blokbay で Webhook URL を次のように設定してください：%s"
 
-#: includes/class-blokbay-pmpro-settings.php:174
+#: includes/class-blokbay-pmpro-settings.php:205
 msgid "API address"
 msgstr "API アドレス"
 
-#: includes/class-blokbay-pmpro-settings.php:176
+#: includes/class-blokbay-pmpro-settings.php:207
 msgid "Leave as it is."
 msgstr "このままにしてください。"
 
-#: includes/class-blokbay-pmpro-settings.php:179
+#: includes/class-blokbay-pmpro-settings.php:210
 msgid "Renewals"
 msgstr "更新"
 
-#: includes/class-blokbay-pmpro-settings.php:180
+#: includes/class-blokbay-pmpro-settings.php:211
 msgid "A crypto wallet cannot be charged automatically. Before each renewal date the member receives an email with a \"Pay now\" link; if the renewal is not paid by the end of the grace period, the membership expires."
 msgstr "暗号資産のウォレットから自動で引き落とすことはできません。更新日の前に、会員には「今すぐ支払う」リンク付きのメールが届きます。猶予期間の終了までに更新が支払われない場合、会員権は失効します。"
 
-#: includes/class-blokbay-pmpro-settings.php:183
+#: includes/class-blokbay-pmpro-settings.php:214
 msgid "Send the payment link"
 msgstr "支払いリンクを送信"
 
-#: includes/class-blokbay-pmpro-settings.php:185
+#: includes/class-blokbay-pmpro-settings.php:216
 msgid "days before the renewal date"
 msgstr "日前（更新日の）"
 
-#: includes/class-blokbay-pmpro-settings.php:188
+#: includes/class-blokbay-pmpro-settings.php:219
 msgid "Reminders"
 msgstr "リマインダー"
 
-#: includes/class-blokbay-pmpro-settings.php:190
+#: includes/class-blokbay-pmpro-settings.php:221
 msgid "Days after the renewal date, separated by commas. Example: 0,3 (on the renewal date and three days later)."
 msgstr "更新日の後の日数をカンマ区切りで指定します。例：0,3（更新日当日と 3 日後）。"
 
-#: includes/class-blokbay-pmpro-settings.php:193
+#: includes/class-blokbay-pmpro-settings.php:224
 msgid "Grace period"
 msgstr "猶予期間"
 
-#: includes/class-blokbay-pmpro-settings.php:195
+#: includes/class-blokbay-pmpro-settings.php:226
 msgid "days after the renewal date, then the membership expires"
 msgstr "日後（更新日の）、その後会員権は失効します"
 

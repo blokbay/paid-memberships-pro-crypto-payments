@@ -4,7 +4,7 @@ Tags: crypto payment gateway, paid memberships pro, crypto subscriptions, usdt, 
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -141,10 +141,21 @@ Use the support forum of this plugin or write to mail@blokbay.com.
 
 == Changelog ==
 
+= 1.1.0 =
+* Connect with Blokbay in one click: a button in the settings signs you in to Blokbay, lets you confirm your wallet address and brings you back with the API keys and the webhook set up. Nothing to copy.
+* Start with just a wallet: enter a wallet address and an email in the settings and press Activate; payments go straight to that wallet.
+* New "Status" panel in the settings: connection, wallet, signed test event from Blokbay and last payment, with a link to fix what is missing.
+* Customers only see the coins your account can really receive (Bitcoin and SOL only when you have added those addresses).
+* Help box for store owners who do not have a wallet yet.
+* Saved keys keep working: sites already set up need no action.
+
 = 1.0.0 =
 * First release: crypto payment gateway for Paid Memberships Pro with one-time and recurring levels, renewals with "Pay now" links, reminders, grace period and expiry, late payments recorded, signed webhooks, status check on return, translations in 15 languages.
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+One-click setup with "Connect with Blokbay", a wallet-only start and a status panel. Saved keys keep working.
 
 = 1.0.0 =
 First release.

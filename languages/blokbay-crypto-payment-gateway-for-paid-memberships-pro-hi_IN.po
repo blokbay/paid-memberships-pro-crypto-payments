@@ -13,13 +13,208 @@ msgstr ""
 "X-Domain: blokbay-crypto-payment-gateway-for-paid-memberships-pro\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:60
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:77
 msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro needs the Paid Memberships Pro plugin. Install and activate it to accept crypto payments for your memberships."
 msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro के लिए Paid Memberships Pro प्लगइन ज़रूरी है। अपनी सदस्यताओं के लिए क्रिप्टो भुगतान स्वीकार करने हेतु इसे इंस्टॉल और सक्रिय करें।"
 
-#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:89 includes/class-pmprogateway-blokbay.php:79
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:106 includes/class-pmprogateway-blokbay.php:79
 msgid "Settings"
 msgstr "सेटिंग्स"
+
+#: includes/class-blokbay-pmpro-connect.php:176
+msgid "Sorry, you are not allowed to do that."
+msgstr "क्षमा करें, आपको यह करने की अनुमति नहीं है।"
+
+#: includes/class-blokbay-pmpro-connect.php:430
+msgid "OK:"
+msgstr "ठीक:"
+
+#: includes/class-blokbay-pmpro-connect.php:430
+msgid "To do:"
+msgstr "करना बाकी:"
+
+#: includes/class-blokbay-pmpro-connect.php:454
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay सहेजी गई गुप्त कुंजी स्वीकार नहीं करता (वह बदल दी गई है या गलत लिखी गई है): भुगतान नहीं बनाए जा सकते।"
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-pmpro-connect.php:454 includes/class-blokbay-pmpro-connect.php:482 includes/class-blokbay-pmpro-connect.php:485 includes/class-blokbay-pmpro-connect.php:569
+msgid "Connect again"
+msgstr "फिर से जोड़ें"
+
+#: includes/class-blokbay-pmpro-connect.php:456
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "अभी Blokbay से संपर्क नहीं हो पा रहा, इसलिए स्थिति नहीं दिखाई जा सकती। एक मिनट बाद यह पेज फिर लोड करें।"
+
+#: includes/class-blokbay-pmpro-connect.php:460
+msgid "Connected: the API keys are valid."
+msgstr "जुड़ा हुआ: API कुंजियां मान्य हैं।"
+
+#. translators: %s: list of coins, for example "USDT, USDC, ETH".
+#: includes/class-blokbay-pmpro-connect.php:471
+#, php-format
+msgid "Wallet set: your customers can pay with %s."
+msgstr "वॉलेट सेट है: आपके ग्राहक %s से भुगतान कर सकते हैं।"
+
+#: includes/class-blokbay-pmpro-connect.php:473
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "अभी कोई वॉलेट पता नहीं है: जब तक आप वह पता नहीं जोड़ते जहां आपको भुगतान चाहिए, ग्राहक भुगतान नहीं कर सकते।"
+
+#: includes/class-blokbay-pmpro-connect.php:473
+msgid "Add your wallet"
+msgstr "अपना वॉलेट जोड़ें"
+
+#: includes/class-blokbay-pmpro-connect.php:482
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "भुगतान सूचनाएं सेट नहीं हैं: Blokbay को इस साइट का पता नहीं मालूम, इसलिए भुगतान की पुष्टि तभी होती है जब ग्राहक वापस आता है।"
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-pmpro-connect.php:485
+#, php-format
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "भुगतान सूचनाएं किसी दूसरी साइट (%s) पर जा रही हैं, इस साइट पर नहीं।"
+
+#. translators: %s: date and time.
+#: includes/class-blokbay-pmpro-connect.php:488
+#, php-format
+msgid "Payment notifications work: last event received on %s."
+msgstr "भुगतान सूचनाएं काम कर रही हैं: आखिरी इवेंट %s को मिला।"
+
+#: includes/class-blokbay-pmpro-connect.php:490
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "इस साइट पर अभी तक कोई भुगतान सूचना नहीं पहुंची। अपने Blokbay डैशबोर्ड से एक परीक्षण इवेंट भेजें और यह पेज फिर लोड करें।"
+
+#: includes/class-blokbay-pmpro-connect.php:490
+msgid "Send a test event"
+msgstr "परीक्षण इवेंट भेजें"
+
+#. translators: 1: amount, 2: currency, 3: date and time.
+#: includes/class-blokbay-pmpro-connect.php:498
+#, php-format
+msgid "Last payment received: %1$s %2$s on %3$s."
+msgstr "आखिरी प्राप्त भुगतान: %1$s %2$s, %3$s को।"
+
+#: includes/class-blokbay-pmpro-connect.php:500
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "अभी तक कोई भुगतान नहीं मिला। 1 USD का असली परीक्षण भुगतान करें और उसे अपने वॉलेट में आते देखें।"
+
+#: includes/class-blokbay-pmpro-connect.php:513
+msgid "Status"
+msgstr "स्थिति"
+
+#: includes/class-blokbay-pmpro-connect.php:515
+msgid "Make a 1 USD test payment"
+msgstr "1 USD का परीक्षण भुगतान करें"
+
+#: includes/class-blokbay-pmpro-connect.php:528
+msgid "Your site is connected to Blokbay: the keys and the payment notifications are set up."
+msgstr "आपकी साइट Blokbay से जुड़ गई है: कुंजियां और भुगतान सूचनाएं सेट हैं।"
+
+#: includes/class-blokbay-pmpro-connect.php:529
+msgid "Crypto payments are active and go straight to your wallet. We created your Blokbay account: check your inbox to open your dashboard."
+msgstr "क्रिप्टो भुगतान सक्रिय हैं और सीधे आपके वॉलेट में जाते हैं। हमने आपका Blokbay खाता बना दिया है: डैशबोर्ड खोलने के लिए अपना इनबॉक्स देखें।"
+
+#: includes/class-blokbay-pmpro-connect.php:530
+msgid "The connection was cancelled. Nothing was changed."
+msgstr "कनेक्शन रद्द कर दिया गया। कुछ भी नहीं बदला।"
+
+#: includes/class-blokbay-pmpro-connect.php:531
+msgid "The connection could not be verified (it expired or was started in another browser). Click the button again."
+msgstr "कनेक्शन सत्यापित नहीं हो सका (वह समाप्त हो गया या किसी दूसरे ब्राउज़र में शुरू हुआ था)। बटन फिर दबाएं।"
+
+#: includes/class-blokbay-pmpro-connect.php:532
+msgid "Blokbay could not complete the connection. Try again in a minute, or paste your API keys in the advanced settings."
+msgstr "Blokbay कनेक्शन पूरा नहीं कर सका। एक मिनट बाद फिर कोशिश करें, या उन्नत सेटिंग्स में अपनी API कुंजियां चिपकाएं।"
+
+#: includes/class-blokbay-pmpro-connect.php:533
+msgid "This email already has a Blokbay account. Use \"Connect with Blokbay\" to connect this site to it."
+msgstr "इस ईमेल का पहले से एक Blokbay खाता है। इस साइट को उससे जोड़ने के लिए \"Connect with Blokbay\" इस्तेमाल करें।"
+
+#: includes/class-blokbay-pmpro-connect.php:534
+msgid "Too many activations from here right now. Use \"Connect with Blokbay\" instead, or try again later."
+msgstr "अभी यहां से बहुत अधिक सक्रियण हुए हैं। इसके बजाय \"Connect with Blokbay\" इस्तेमाल करें, या बाद में कोशिश करें।"
+
+#: includes/class-blokbay-pmpro-connect.php:535
+msgid "The wallet address is not valid: paste an EVM address (0x followed by 40 characters)."
+msgstr "वॉलेट पता मान्य नहीं है: एक EVM पता चिपकाएं (0x के बाद 40 अक्षर)।"
+
+#: includes/class-blokbay-pmpro-connect.php:536
+msgid "Enter a valid email address."
+msgstr "एक मान्य ईमेल पता दर्ज करें।"
+
+#: includes/class-blokbay-pmpro-connect.php:537
+msgid "One-click activation needs a public https address for this site. Paste your API keys in the advanced settings instead."
+msgstr "एक क्लिक वाले सक्रियण के लिए इस साइट का सार्वजनिक https पता चाहिए। इसके बजाय उन्नत सेटिंग्स में अपनी API कुंजियां चिपकाएं।"
+
+#: includes/class-blokbay-pmpro-connect.php:559
+msgid "Connect with Blokbay"
+msgstr "Connect with Blokbay"
+
+#: includes/class-blokbay-pmpro-connect.php:563
+msgid "Connected to Blokbay"
+msgstr "Blokbay से जुड़ा हुआ"
+
+#. translators: %s: email address of the Blokbay account.
+#: includes/class-blokbay-pmpro-connect.php:566
+#, php-format
+msgid "Blokbay account: %s"
+msgstr "Blokbay खाता: %s"
+
+#: includes/class-blokbay-pmpro-connect.php:568
+msgid "Open the Blokbay dashboard"
+msgstr "Blokbay डैशबोर्ड खोलें"
+
+#: includes/class-blokbay-pmpro-connect.php:572
+msgid "Connect with Blokbay in one click"
+msgstr "एक क्लिक में Blokbay से जुड़ें"
+
+#: includes/class-blokbay-pmpro-connect.php:573
+msgid "Sign in to Blokbay (or create your account), confirm the wallet where you want to be paid and come back here: the keys and the payment notifications are set up for you. Nothing to copy."
+msgstr "Blokbay में साइन इन करें (या अपना खाता बनाएं), वह वॉलेट पुष्टि करें जहां आपको भुगतान चाहिए और यहां लौट आएं: कुंजियां और भुगतान सूचनाएं अपने आप सेट हो जाती हैं। कुछ कॉपी नहीं करना।"
+
+#: includes/class-blokbay-pmpro-connect.php:577
+msgid "Or start with just a wallet"
+msgstr "या केवल एक वॉलेट से शुरू करें"
+
+#: includes/class-blokbay-pmpro-connect.php:578
+msgid "Enter the wallet address where you want to be paid and your email. Payments work right away and go straight to that wallet; we create your Blokbay account and email you the link to your dashboard."
+msgstr "वह वॉलेट पता जहां आपको भुगतान चाहिए और अपना ईमेल दर्ज करें। भुगतान तुरंत काम करते हैं और सीधे उसी वॉलेट में जाते हैं; हम आपका Blokbay खाता बनाते हैं और डैशबोर्ड का लिंक ईमेल करते हैं।"
+
+#: includes/class-blokbay-pmpro-connect.php:579
+msgid "Wallet address (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+msgstr "वॉलेट पता (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+
+#: includes/class-blokbay-pmpro-connect.php:581
+msgid "Email"
+msgstr "ईमेल"
+
+#: includes/class-blokbay-pmpro-connect.php:583
+msgid "Activate"
+msgstr "सक्रिय करें"
+
+#: includes/class-blokbay-pmpro-connect.php:584
+msgid "Only the public address: Blokbay never asks for private keys or recovery phrases. Already have a Blokbay account? Use \"Connect with Blokbay\"."
+msgstr "केवल सार्वजनिक पता: Blokbay कभी निजी कुंजियां या रिकवरी वाक्यांश नहीं मांगता। पहले से Blokbay खाता है? \"Connect with Blokbay\" इस्तेमाल करें।"
+
+#: includes/class-blokbay-pmpro-connect.php:585
+msgid "No wallet yet? Create one in 2 minutes."
+msgstr "अभी वॉलेट नहीं है? 2 मिनट में बनाएं।"
+
+#: includes/class-blokbay-pmpro-connect.php:585
+msgid "Do not use the deposit address of an exchange: use a wallet whose keys you hold."
+msgstr "किसी एक्सचेंज का जमा पता इस्तेमाल न करें: ऐसा वॉलेट लें जिसकी कुंजियां आपके पास हों।"
+
+#: includes/class-blokbay-pmpro-connect.php:585
+msgid "Which wallet to choose"
+msgstr "कौन सा वॉलेट चुनें"
+
+#: includes/class-blokbay-pmpro-connect.php:662
+msgid "Advanced settings: API keys (for developers)"
+msgstr "उन्नत सेटिंग्स: API कुंजियां (डेवलपर्स के लिए)"
+
+#: includes/class-blokbay-pmpro-connect.php:671
+msgid "These fields are filled in automatically when you connect. Paste keys by hand only if you manage them yourself."
+msgstr "जुड़ने पर ये फ़ील्ड अपने आप भर जाते हैं। कुंजियां हाथ से तभी चिपकाएं जब आप उन्हें खुद संभालते हों।"
 
 #: includes/class-blokbay-pmpro-payments.php:137 includes/class-blokbay-pmpro-renewals.php:323
 msgid "Membership"
@@ -57,7 +252,7 @@ msgstr "इस नवीनीकरण का अब भुगतान नह�
 msgid "The crypto payment could not be created. Please try again in a moment."
 msgstr "क्रिप्टो भुगतान नहीं बनाया जा सका। कृपया थोड़ी देर बाद फिर से कोशिश करें।"
 
-#: includes/class-blokbay-pmpro-payments.php:423
+#: includes/class-blokbay-pmpro-payments.php:424
 msgid "Blokbay: the crypto payment expired without being paid. The member can pay again with a new payment."
 msgstr "Blokbay: क्रिप्टो भुगतान बिना भुगतान के समाप्त हो गया। सदस्य नए भुगतान से फिर से भुगतान कर सकता है।"
 
@@ -139,87 +334,87 @@ msgstr "%2$s पर अपनी %1$s सदस्यता का नवीन�
 msgid "Your %1$s membership renews on %2$s."
 msgstr "आपकी %1$s सदस्यता का नवीनीकरण %2$s को है।"
 
-#: includes/class-blokbay-pmpro-settings.php:136
+#: includes/class-blokbay-pmpro-settings.php:167
 msgid "Accept USDT, USDC, ETH, BTC and SOL for your memberships. Each payment goes straight to your wallet: Blokbay never holds the funds. Fixed fee of 1% per payment, no monthly cost, no documents to send."
 msgstr "अपनी सदस्यताओं के लिए USDT, USDC, ETH, BTC और SOL स्वीकार करें। हर भुगतान सीधे आपके वॉलेट में जाता है: Blokbay कभी फंड अपने पास नहीं रखता। हर भुगतान पर 1% की तय फीस, कोई मासिक शुल्क नहीं, कोई दस्तावेज़ नहीं भेजने।"
 
 #. translators: %s: address of the Blokbay dashboard.
-#: includes/class-blokbay-pmpro-settings.php:141
+#: includes/class-blokbay-pmpro-settings.php:172
 #, php-format
 msgid "Create your keys in the Blokbay dashboard, \"Payments on your site\": %s"
 msgstr "Blokbay डैशबोर्ड में \"आपकी साइट पर भुगतान\" में अपनी कुंजियाँ बनाएँ: %s"
 
-#: includes/class-blokbay-pmpro-settings.php:147
+#: includes/class-blokbay-pmpro-settings.php:178
 msgid "The currency of your memberships is not accepted by Blokbay. Choose USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED in the Paid Memberships Pro settings."
 msgstr "आपकी सदस्यताओं की मुद्रा Blokbay स्वीकार नहीं करता। Paid Memberships Pro की सेटिंग्स में USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD या AED चुनें।"
 
-#: includes/class-blokbay-pmpro-settings.php:149
+#: includes/class-blokbay-pmpro-settings.php:180
 msgid "Blokbay keys"
 msgstr "Blokbay कुंजियाँ"
 
-#: includes/class-blokbay-pmpro-settings.php:152
+#: includes/class-blokbay-pmpro-settings.php:183
 msgid "Secret key"
 msgstr "गुप्त कुंजी"
 
-#: includes/class-blokbay-pmpro-settings.php:153 includes/class-blokbay-pmpro-settings.php:162
+#: includes/class-blokbay-pmpro-settings.php:184 includes/class-blokbay-pmpro-settings.php:193
 msgid "Saved. Leave empty to keep it."
 msgstr "सहेजा गया। इसे रखने के लिए खाली छोड़ें।"
 
-#: includes/class-blokbay-pmpro-settings.php:156
+#: includes/class-blokbay-pmpro-settings.php:187
 msgid "Public key"
 msgstr "सार्वजनिक कुंजी"
 
-#: includes/class-blokbay-pmpro-settings.php:158
+#: includes/class-blokbay-pmpro-settings.php:189
 msgid "Checked on every webhook."
 msgstr "हर वेबहुक पर जाँची जाती है।"
 
-#: includes/class-blokbay-pmpro-settings.php:161
+#: includes/class-blokbay-pmpro-settings.php:192
 msgid "Webhook signing secret"
 msgstr "वेबहुक साइनिंग सीक्रेट"
 
 #. translators: %s: webhook address of this site.
-#: includes/class-blokbay-pmpro-settings.php:167
+#: includes/class-blokbay-pmpro-settings.php:198
 #, php-format
 msgid "In Blokbay set the webhook URL to: %s"
 msgstr "Blokbay में वेबहुक URL यह रखें: %s"
 
-#: includes/class-blokbay-pmpro-settings.php:174
+#: includes/class-blokbay-pmpro-settings.php:205
 msgid "API address"
 msgstr "API पता"
 
-#: includes/class-blokbay-pmpro-settings.php:176
+#: includes/class-blokbay-pmpro-settings.php:207
 msgid "Leave as it is."
 msgstr "इसे वैसे ही रहने दें।"
 
-#: includes/class-blokbay-pmpro-settings.php:179
+#: includes/class-blokbay-pmpro-settings.php:210
 msgid "Renewals"
 msgstr "नवीनीकरण"
 
-#: includes/class-blokbay-pmpro-settings.php:180
+#: includes/class-blokbay-pmpro-settings.php:211
 msgid "A crypto wallet cannot be charged automatically. Before each renewal date the member receives an email with a \"Pay now\" link; if the renewal is not paid by the end of the grace period, the membership expires."
 msgstr "क्रिप्टो वॉलेट से अपने-आप पैसे नहीं काटे जा सकते। हर नवीनीकरण तारीख से पहले सदस्य को \"अभी भुगतान करें\" लिंक वाला ईमेल मिलता है; अगर अनुग्रह अवधि खत्म होने तक भुगतान नहीं हुआ, तो सदस्यता समाप्त हो जाती है।"
 
-#: includes/class-blokbay-pmpro-settings.php:183
+#: includes/class-blokbay-pmpro-settings.php:214
 msgid "Send the payment link"
 msgstr "भुगतान लिंक भेजें"
 
-#: includes/class-blokbay-pmpro-settings.php:185
+#: includes/class-blokbay-pmpro-settings.php:216
 msgid "days before the renewal date"
 msgstr "दिन पहले (नवीनीकरण तारीख से)"
 
-#: includes/class-blokbay-pmpro-settings.php:188
+#: includes/class-blokbay-pmpro-settings.php:219
 msgid "Reminders"
 msgstr "रिमाइंडर"
 
-#: includes/class-blokbay-pmpro-settings.php:190
+#: includes/class-blokbay-pmpro-settings.php:221
 msgid "Days after the renewal date, separated by commas. Example: 0,3 (on the renewal date and three days later)."
 msgstr "नवीनीकरण तारीख के बाद के दिन, कॉमा से अलग करें। उदाहरण: 0,3 (नवीनीकरण के दिन और तीन दिन बाद)।"
 
-#: includes/class-blokbay-pmpro-settings.php:193
+#: includes/class-blokbay-pmpro-settings.php:224
 msgid "Grace period"
 msgstr "अनुग्रह अवधि"
 
-#: includes/class-blokbay-pmpro-settings.php:195
+#: includes/class-blokbay-pmpro-settings.php:226
 msgid "days after the renewal date, then the membership expires"
 msgstr "दिन बाद (नवीनीकरण तारीख से), फिर सदस्यता समाप्त"
 

@@ -19,10 +19,18 @@ if ( is_multisite() ) {
 	foreach ( $blokbay_pmpro_site_ids as $blokbay_pmpro_site_id ) {
 		switch_to_blog( (int) $blokbay_pmpro_site_id );
 		delete_option( 'blokbay_pmpro' );
+		delete_option( 'blokbay_pmpro_connected' );
+		delete_option( 'blokbay_pmpro_webhook_ok' );
+		delete_option( 'blokbay_pmpro_coins' );
+		delete_transient( 'blokbay_pmpro_connect_status' );
 		wp_clear_scheduled_hook( 'blokbay_pmpro_renewals' );
 		restore_current_blog();
 	}
 } else {
 	delete_option( 'blokbay_pmpro' );
+	delete_option( 'blokbay_pmpro_connected' );
+	delete_option( 'blokbay_pmpro_webhook_ok' );
+	delete_option( 'blokbay_pmpro_coins' );
+	delete_transient( 'blokbay_pmpro_connect_status' );
 	wp_clear_scheduled_hook( 'blokbay_pmpro_renewals' );
 }

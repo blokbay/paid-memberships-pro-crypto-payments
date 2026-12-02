@@ -325,7 +325,7 @@ class Blokbay_PMPro_Renewals {
 		$date     = date_i18n( get_option( 'date_format' ), $due ? $due + (int) ( (float) get_option( 'gmt_offset' ) * HOUR_IN_SECONDS ) : time() );
 		$amount   = html_entity_decode( wp_strip_all_tags( pmpro_formatPrice( $total ) ), ENT_QUOTES, 'UTF-8' );
 		$hello = __( 'Hello,', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' );
-		$pay   = __( 'Pay now in crypto (USDT, USDC, ETH, BTC or SOL) with this link:', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' ) . "\n" . $link;
+		$pay   = Blokbay_PMPro_Connect::only_my_coins( __( 'Pay now in crypto (USDT, USDC, ETH, BTC or SOL) with this link:', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' ) ) . "\n" . $link;
 		$free  = __( 'Nothing is charged automatically: if you do not want to renew, simply do not pay.', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' );
 		/* translators: %d: number of days of the grace period. */
 		$grace = sprintf( __( 'If the renewal is not paid within %d days of the renewal date, the membership expires.', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' ), (int) Blokbay_PMPro_Settings::get( 'grace_days' ) );

@@ -1,0 +1,270 @@
+msgid ""
+msgstr ""
+"Language: hi_IN\n"
+"Project-Id-Version: Blokbay Crypto Payment Gateway for Paid Memberships Pro 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-payment-gateway-for-paid-memberships-pro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
+"PO-Revision-Date: 2026-12-01 00:00+0000\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: Blokbay <mail@blokbay.com>\n"
+"X-Domain: blokbay-crypto-payment-gateway-for-paid-memberships-pro\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:60
+msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro needs the Paid Memberships Pro plugin. Install and activate it to accept crypto payments for your memberships."
+msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro के लिए Paid Memberships Pro प्लगइन ज़रूरी है। अपनी सदस्यताओं के लिए क्रिप्टो भुगतान स्वीकार करने हेतु इसे इंस्टॉल और सक्रिय करें।"
+
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:89 includes/class-pmprogateway-blokbay.php:79
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+#: includes/class-blokbay-pmpro-payments.php:137 includes/class-blokbay-pmpro-renewals.php:323
+msgid "Membership"
+msgstr "सदस्यता"
+
+#. translators: 1: membership level name, 2: site name.
+#: includes/class-blokbay-pmpro-payments.php:144
+#, php-format
+msgid "%1$s - %2$s"
+msgstr "%1$s - %2$s"
+
+#: includes/class-blokbay-pmpro-payments.php:182
+msgid "Blokbay: the crypto payment could not be created (check the secret key and the currency)."
+msgstr "Blokbay: क्रिप्टो भुगतान नहीं बनाया जा सका (गुप्त कुंजी और मुद्रा जाँचें)।"
+
+#. translators: 1: coin, 2: network, 3: transaction hash or payment id.
+#: includes/class-blokbay-pmpro-payments.php:265
+#, php-format
+msgid "Blokbay: paid in %1$s on %2$s, transaction %3$s."
+msgstr "Blokbay: %2$s पर %1$s में भुगतान, लेनदेन %3$s।"
+
+#: includes/class-blokbay-pmpro-payments.php:321
+msgid "Blokbay: renewal paid after the membership had expired; the level was given again for one period."
+msgstr "Blokbay: सदस्यता समाप्त होने के बाद नवीनीकरण का भुगतान हुआ; स्तर एक अवधि के लिए फिर से दिया गया।"
+
+#: includes/class-blokbay-pmpro-payments.php:343 includes/class-blokbay-pmpro-payments.php:360 includes/class-blokbay-pmpro-payments.php:364
+msgid "This link is not valid."
+msgstr "यह लिंक मान्य नहीं है।"
+
+#: includes/class-blokbay-pmpro-payments.php:347 includes/class-blokbay-pmpro-payments.php:376
+msgid "This renewal can no longer be paid. Please sign up again from the membership page."
+msgstr "इस नवीनीकरण का अब भुगतान नहीं किया जा सकता। कृपया सदस्यता पेज से फिर से साइन अप करें।"
+
+#: includes/class-blokbay-pmpro-payments.php:380 includes/class-pmprogateway-blokbay.php:172
+msgid "The crypto payment could not be created. Please try again in a moment."
+msgstr "क्रिप्टो भुगतान नहीं बनाया जा सका। कृपया थोड़ी देर बाद फिर से कोशिश करें।"
+
+#: includes/class-blokbay-pmpro-payments.php:423
+msgid "Blokbay: the crypto payment expired without being paid. The member can pay again with a new payment."
+msgstr "Blokbay: क्रिप्टो भुगतान बिना भुगतान के समाप्त हो गया। सदस्य नए भुगतान से फिर से भुगतान कर सकता है।"
+
+#: includes/class-blokbay-pmpro-renewals.php:147
+msgid "Blokbay: renewal closed because the subscription was cancelled."
+msgstr "Blokbay: सब्सक्रिप्शन रद्द होने के कारण नवीनीकरण बंद कर दिया गया।"
+
+#: includes/class-blokbay-pmpro-renewals.php:226
+msgid "Blokbay: renewal order created, waiting for the crypto payment."
+msgstr "Blokbay: नवीनीकरण ऑर्डर बनाया गया, क्रिप्टो भुगतान की प्रतीक्षा है।"
+
+#: includes/class-blokbay-pmpro-renewals.php:271
+msgid "Blokbay: renewal not paid by the end of the grace period, the membership expired."
+msgstr "Blokbay: अनुग्रह अवधि खत्म होने तक नवीनीकरण का भुगतान नहीं हुआ, सदस्यता समाप्त हो गई।"
+
+#: includes/class-blokbay-pmpro-renewals.php:327
+msgid "Hello,"
+msgstr "नमस्ते,"
+
+#: includes/class-blokbay-pmpro-renewals.php:328
+msgid "Pay now in crypto (USDT, USDC, ETH, BTC or SOL) with this link:"
+msgstr "इस लिंक से अभी क्रिप्टो (USDT, USDC, ETH, BTC या SOL) में भुगतान करें:"
+
+#: includes/class-blokbay-pmpro-renewals.php:329
+msgid "Nothing is charged automatically: if you do not want to renew, simply do not pay."
+msgstr "कुछ भी अपने-आप नहीं काटा जाता: अगर आप नवीनीकरण नहीं करना चाहते, तो बस भुगतान न करें।"
+
+#. translators: %d: number of days of the grace period.
+#: includes/class-blokbay-pmpro-renewals.php:331
+#, php-format
+msgid "If the renewal is not paid within %d days of the renewal date, the membership expires."
+msgstr "अगर नवीनीकरण की तारीख के %d दिनों के भीतर भुगतान नहीं हुआ, तो सदस्यता समाप्त हो जाएगी।"
+
+#. translators: %s: amount to pay.
+#: includes/class-blokbay-pmpro-renewals.php:333
+#, php-format
+msgid "Amount: %s"
+msgstr "राशि: %s"
+
+#. translators: 1: membership level name, 2: site name.
+#: includes/class-blokbay-pmpro-renewals.php:336
+#, php-format
+msgid "Your %1$s membership at %2$s has expired"
+msgstr "%2$s पर आपकी %1$s सदस्यता समाप्त हो गई है"
+
+#. translators: %s: membership level name.
+#: includes/class-blokbay-pmpro-renewals.php:340
+#, php-format
+msgid "The renewal of your %s membership was not paid, so the membership has expired."
+msgstr "आपकी %s सदस्यता के नवीनीकरण का भुगतान नहीं हुआ, इसलिए सदस्यता समाप्त हो गई है।"
+
+#. translators: %s: address of the membership levels page.
+#: includes/class-blokbay-pmpro-renewals.php:342
+#, php-format
+msgid "You can join again at any time: %s"
+msgstr "आप कभी भी फिर से जुड़ सकते हैं: %s"
+
+#. translators: 1: membership level name, 2: site name.
+#: includes/class-blokbay-pmpro-renewals.php:346
+#, php-format
+msgid "Reminder: renew your %1$s membership at %2$s"
+msgstr "रिमाइंडर: %2$s पर अपनी %1$s सदस्यता का नवीनीकरण करें"
+
+#. translators: 1: membership level name, 2: renewal date.
+#: includes/class-blokbay-pmpro-renewals.php:350
+#, php-format
+msgid "The renewal of your %1$s membership was due on %2$s and has not been paid yet."
+msgstr "आपकी %1$s सदस्यता का नवीनीकरण %2$s को देय था और अभी तक भुगतान नहीं हुआ है।"
+
+#. translators: 1: membership level name, 2: site name.
+#: includes/class-blokbay-pmpro-renewals.php:356
+#, php-format
+msgid "Renew your %1$s membership at %2$s"
+msgstr "%2$s पर अपनी %1$s सदस्यता का नवीनीकरण करें"
+
+#. translators: 1: membership level name, 2: renewal date.
+#: includes/class-blokbay-pmpro-renewals.php:360
+#, php-format
+msgid "Your %1$s membership renews on %2$s."
+msgstr "आपकी %1$s सदस्यता का नवीनीकरण %2$s को है।"
+
+#: includes/class-blokbay-pmpro-settings.php:136
+msgid "Accept USDT, USDC, ETH, BTC and SOL for your memberships. Each payment goes straight to your wallet: Blokbay never holds the funds. Fixed fee of 1% per payment, no monthly cost, no documents to send."
+msgstr "अपनी सदस्यताओं के लिए USDT, USDC, ETH, BTC और SOL स्वीकार करें। हर भुगतान सीधे आपके वॉलेट में जाता है: Blokbay कभी फंड अपने पास नहीं रखता। हर भुगतान पर 1% की तय फीस, कोई मासिक शुल्क नहीं, कोई दस्तावेज़ नहीं भेजने।"
+
+#. translators: %s: address of the Blokbay dashboard.
+#: includes/class-blokbay-pmpro-settings.php:141
+#, php-format
+msgid "Create your keys in the Blokbay dashboard, \"Payments on your site\": %s"
+msgstr "Blokbay डैशबोर्ड में \"आपकी साइट पर भुगतान\" में अपनी कुंजियाँ बनाएँ: %s"
+
+#: includes/class-blokbay-pmpro-settings.php:147
+msgid "The currency of your memberships is not accepted by Blokbay. Choose USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED in the Paid Memberships Pro settings."
+msgstr "आपकी सदस्यताओं की मुद्रा Blokbay स्वीकार नहीं करता। Paid Memberships Pro की सेटिंग्स में USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD या AED चुनें।"
+
+#: includes/class-blokbay-pmpro-settings.php:149
+msgid "Blokbay keys"
+msgstr "Blokbay कुंजियाँ"
+
+#: includes/class-blokbay-pmpro-settings.php:152
+msgid "Secret key"
+msgstr "गुप्त कुंजी"
+
+#: includes/class-blokbay-pmpro-settings.php:153 includes/class-blokbay-pmpro-settings.php:162
+msgid "Saved. Leave empty to keep it."
+msgstr "सहेजा गया। इसे रखने के लिए खाली छोड़ें।"
+
+#: includes/class-blokbay-pmpro-settings.php:156
+msgid "Public key"
+msgstr "सार्वजनिक कुंजी"
+
+#: includes/class-blokbay-pmpro-settings.php:158
+msgid "Checked on every webhook."
+msgstr "हर वेबहुक पर जाँची जाती है।"
+
+#: includes/class-blokbay-pmpro-settings.php:161
+msgid "Webhook signing secret"
+msgstr "वेबहुक साइनिंग सीक्रेट"
+
+#. translators: %s: webhook address of this site.
+#: includes/class-blokbay-pmpro-settings.php:167
+#, php-format
+msgid "In Blokbay set the webhook URL to: %s"
+msgstr "Blokbay में वेबहुक URL यह रखें: %s"
+
+#: includes/class-blokbay-pmpro-settings.php:174
+msgid "API address"
+msgstr "API पता"
+
+#: includes/class-blokbay-pmpro-settings.php:176
+msgid "Leave as it is."
+msgstr "इसे वैसे ही रहने दें।"
+
+#: includes/class-blokbay-pmpro-settings.php:179
+msgid "Renewals"
+msgstr "नवीनीकरण"
+
+#: includes/class-blokbay-pmpro-settings.php:180
+msgid "A crypto wallet cannot be charged automatically. Before each renewal date the member receives an email with a \"Pay now\" link; if the renewal is not paid by the end of the grace period, the membership expires."
+msgstr "क्रिप्टो वॉलेट से अपने-आप पैसे नहीं काटे जा सकते। हर नवीनीकरण तारीख से पहले सदस्य को \"अभी भुगतान करें\" लिंक वाला ईमेल मिलता है; अगर अनुग्रह अवधि खत्म होने तक भुगतान नहीं हुआ, तो सदस्यता समाप्त हो जाती है।"
+
+#: includes/class-blokbay-pmpro-settings.php:183
+msgid "Send the payment link"
+msgstr "भुगतान लिंक भेजें"
+
+#: includes/class-blokbay-pmpro-settings.php:185
+msgid "days before the renewal date"
+msgstr "दिन पहले (नवीनीकरण तारीख से)"
+
+#: includes/class-blokbay-pmpro-settings.php:188
+msgid "Reminders"
+msgstr "रिमाइंडर"
+
+#: includes/class-blokbay-pmpro-settings.php:190
+msgid "Days after the renewal date, separated by commas. Example: 0,3 (on the renewal date and three days later)."
+msgstr "नवीनीकरण तारीख के बाद के दिन, कॉमा से अलग करें। उदाहरण: 0,3 (नवीनीकरण के दिन और तीन दिन बाद)।"
+
+#: includes/class-blokbay-pmpro-settings.php:193
+msgid "Grace period"
+msgstr "अनुग्रह अवधि"
+
+#: includes/class-blokbay-pmpro-settings.php:195
+msgid "days after the renewal date, then the membership expires"
+msgstr "दिन बाद (नवीनीकरण तारीख से), फिर सदस्यता समाप्त"
+
+#: includes/class-pmprogateway-blokbay.php:49
+msgid "Crypto (Blokbay)"
+msgstr "क्रिप्टो (Blokbay)"
+
+#: includes/class-pmprogateway-blokbay.php:69
+msgid "Members pay in USDT, USDC, ETH, BTC or SOL, straight to your wallet. Renewals are paid with a \"Pay now\" link sent by email; unpaid memberships expire after the grace period. 1% per payment."
+msgstr "सदस्य USDT, USDC, ETH, BTC या SOL में सीधे आपके वॉलेट में भुगतान करते हैं। नवीनीकरण का भुगतान ईमेल से भेजे गए \"अभी भुगतान करें\" लिंक से होता है; बिना भुगतान वाली सदस्यताएँ अनुग्रह अवधि के बाद समाप्त हो जाती हैं। हर भुगतान पर 1%।"
+
+#: includes/class-pmprogateway-blokbay.php:123
+msgid "Pay with crypto"
+msgstr "क्रिप्टो से भुगतान करें"
+
+#: includes/class-pmprogateway-blokbay.php:126
+msgid "After you press the button you choose the coin (USDT, USDC, ETH, BTC or SOL) and pay from your wallet or exchange, then you come back here."
+msgstr "बटन दबाने के बाद आप कॉइन (USDT, USDC, ETH, BTC या SOL) चुनते हैं, अपने वॉलेट या एक्सचेंज से भुगतान करते हैं और फिर यहाँ लौट आते हैं।"
+
+#: includes/class-pmprogateway-blokbay.php:128
+msgid "Renewals are never charged automatically: before each renewal you receive an email with a \"Pay now\" link."
+msgstr "नवीनीकरण कभी अपने-आप नहीं काटा जाता: हर नवीनीकरण से पहले आपको \"अभी भुगतान करें\" लिंक वाला ईमेल मिलता है।"
+
+#: includes/class-pmprogateway-blokbay.php:160
+msgid "Crypto payments are not configured yet. Please contact the site owner."
+msgstr "क्रिप्टो भुगतान अभी सेट नहीं किए गए हैं। कृपया साइट के मालिक से संपर्क करें।"
+
+#: includes/class-pmprogateway-blokbay.php:164
+msgid "This currency cannot be paid in crypto. Please contact the site owner."
+msgstr "इस मुद्रा का भुगतान क्रिप्टो में नहीं किया जा सकता। कृपया साइट के मालिक से संपर्क करें।"
+
+#: includes/class-pmprogateway-blokbay.php:187
+msgid "This order is not waiting for a payment."
+msgstr "यह ऑर्डर भुगतान की प्रतीक्षा में नहीं है।"
+
+#: includes/class-pmprogateway-blokbay.php:190
+msgid "The crypto payment has not been received yet."
+msgstr "क्रिप्टो भुगतान अभी तक नहीं मिला है।"
+
+#. Plugin Name of the plugin
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
+msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro"
+msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro"
+
+#. Description of the plugin
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
+msgid "Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a \"Pay now\" link, never charged automatically. 1% per payment."
+msgstr "Paid Memberships Pro के साथ सदस्यताएँ और आवर्ती सब्सक्रिप्शन क्रिप्टो में बेचें: USDT, USDC, ETH, BTC और SOL सीधे आपके वॉलेट में। नवीनीकरण का भुगतान \"अभी भुगतान करें\" लिंक से होता है, कभी अपने-आप नहीं काटा जाता। हर भुगतान पर 1%।"

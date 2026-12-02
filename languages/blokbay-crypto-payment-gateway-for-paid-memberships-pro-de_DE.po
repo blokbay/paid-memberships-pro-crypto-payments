@@ -1,0 +1,270 @@
+msgid ""
+msgstr ""
+"Language: de_DE\n"
+"Project-Id-Version: Blokbay Crypto Payment Gateway for Paid Memberships Pro 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-payment-gateway-for-paid-memberships-pro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
+"PO-Revision-Date: 2026-12-01 00:00+0000\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: Blokbay <mail@blokbay.com>\n"
+"X-Domain: blokbay-crypto-payment-gateway-for-paid-memberships-pro\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:60
+msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro needs the Paid Memberships Pro plugin. Install and activate it to accept crypto payments for your memberships."
+msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro benötigt das Plugin Paid Memberships Pro. Installieren und aktivieren Sie es, um Krypto-Zahlungen für Ihre Mitgliedschaften anzunehmen."
+
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:89 includes/class-pmprogateway-blokbay.php:79
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/class-blokbay-pmpro-payments.php:137 includes/class-blokbay-pmpro-renewals.php:323
+msgid "Membership"
+msgstr "Mitgliedschaft"
+
+#. translators: 1: membership level name, 2: site name.
+#: includes/class-blokbay-pmpro-payments.php:144
+#, php-format
+msgid "%1$s - %2$s"
+msgstr "%1$s - %2$s"
+
+#: includes/class-blokbay-pmpro-payments.php:182
+msgid "Blokbay: the crypto payment could not be created (check the secret key and the currency)."
+msgstr "Blokbay: Die Krypto-Zahlung konnte nicht erstellt werden (geheimen Schlüssel und Währung prüfen)."
+
+#. translators: 1: coin, 2: network, 3: transaction hash or payment id.
+#: includes/class-blokbay-pmpro-payments.php:265
+#, php-format
+msgid "Blokbay: paid in %1$s on %2$s, transaction %3$s."
+msgstr "Blokbay: bezahlt in %1$s auf %2$s, Transaktion %3$s."
+
+#: includes/class-blokbay-pmpro-payments.php:321
+msgid "Blokbay: renewal paid after the membership had expired; the level was given again for one period."
+msgstr "Blokbay: Verlängerung nach Ablauf der Mitgliedschaft bezahlt; das Level wurde für einen Zeitraum erneut vergeben."
+
+#: includes/class-blokbay-pmpro-payments.php:343 includes/class-blokbay-pmpro-payments.php:360 includes/class-blokbay-pmpro-payments.php:364
+msgid "This link is not valid."
+msgstr "Dieser Link ist ungültig."
+
+#: includes/class-blokbay-pmpro-payments.php:347 includes/class-blokbay-pmpro-payments.php:376
+msgid "This renewal can no longer be paid. Please sign up again from the membership page."
+msgstr "Diese Verlängerung kann nicht mehr bezahlt werden. Bitte melden Sie sich über die Mitgliedschaftsseite erneut an."
+
+#: includes/class-blokbay-pmpro-payments.php:380 includes/class-pmprogateway-blokbay.php:172
+msgid "The crypto payment could not be created. Please try again in a moment."
+msgstr "Die Krypto-Zahlung konnte nicht erstellt werden. Bitte versuchen Sie es gleich noch einmal."
+
+#: includes/class-blokbay-pmpro-payments.php:423
+msgid "Blokbay: the crypto payment expired without being paid. The member can pay again with a new payment."
+msgstr "Blokbay: Die Krypto-Zahlung ist unbezahlt abgelaufen. Das Mitglied kann mit einer neuen Zahlung erneut bezahlen."
+
+#: includes/class-blokbay-pmpro-renewals.php:147
+msgid "Blokbay: renewal closed because the subscription was cancelled."
+msgstr "Blokbay: Verlängerung geschlossen, weil das Abonnement gekündigt wurde."
+
+#: includes/class-blokbay-pmpro-renewals.php:226
+msgid "Blokbay: renewal order created, waiting for the crypto payment."
+msgstr "Blokbay: Verlängerungsbestellung erstellt, Krypto-Zahlung ausstehend."
+
+#: includes/class-blokbay-pmpro-renewals.php:271
+msgid "Blokbay: renewal not paid by the end of the grace period, the membership expired."
+msgstr "Blokbay: Verlängerung bis zum Ende der Kulanzfrist nicht bezahlt, die Mitgliedschaft ist abgelaufen."
+
+#: includes/class-blokbay-pmpro-renewals.php:327
+msgid "Hello,"
+msgstr "Hallo,"
+
+#: includes/class-blokbay-pmpro-renewals.php:328
+msgid "Pay now in crypto (USDT, USDC, ETH, BTC or SOL) with this link:"
+msgstr "Jetzt in Krypto (USDT, USDC, ETH, BTC oder SOL) über diesen Link bezahlen:"
+
+#: includes/class-blokbay-pmpro-renewals.php:329
+msgid "Nothing is charged automatically: if you do not want to renew, simply do not pay."
+msgstr "Es wird nichts automatisch abgebucht: Wenn Sie nicht verlängern möchten, zahlen Sie einfach nicht."
+
+#. translators: %d: number of days of the grace period.
+#: includes/class-blokbay-pmpro-renewals.php:331
+#, php-format
+msgid "If the renewal is not paid within %d days of the renewal date, the membership expires."
+msgstr "Wird die Verlängerung nicht innerhalb von %d Tagen nach dem Verlängerungsdatum bezahlt, läuft die Mitgliedschaft ab."
+
+#. translators: %s: amount to pay.
+#: includes/class-blokbay-pmpro-renewals.php:333
+#, php-format
+msgid "Amount: %s"
+msgstr "Betrag: %s"
+
+#. translators: 1: membership level name, 2: site name.
+#: includes/class-blokbay-pmpro-renewals.php:336
+#, php-format
+msgid "Your %1$s membership at %2$s has expired"
+msgstr "Ihre Mitgliedschaft %1$s bei %2$s ist abgelaufen"
+
+#. translators: %s: membership level name.
+#: includes/class-blokbay-pmpro-renewals.php:340
+#, php-format
+msgid "The renewal of your %s membership was not paid, so the membership has expired."
+msgstr "Die Verlängerung Ihrer Mitgliedschaft %s wurde nicht bezahlt, daher ist die Mitgliedschaft abgelaufen."
+
+#. translators: %s: address of the membership levels page.
+#: includes/class-blokbay-pmpro-renewals.php:342
+#, php-format
+msgid "You can join again at any time: %s"
+msgstr "Sie können jederzeit wieder beitreten: %s"
+
+#. translators: 1: membership level name, 2: site name.
+#: includes/class-blokbay-pmpro-renewals.php:346
+#, php-format
+msgid "Reminder: renew your %1$s membership at %2$s"
+msgstr "Erinnerung: Verlängern Sie Ihre Mitgliedschaft %1$s bei %2$s"
+
+#. translators: 1: membership level name, 2: renewal date.
+#: includes/class-blokbay-pmpro-renewals.php:350
+#, php-format
+msgid "The renewal of your %1$s membership was due on %2$s and has not been paid yet."
+msgstr "Die Verlängerung Ihrer Mitgliedschaft %1$s war am %2$s fällig und wurde noch nicht bezahlt."
+
+#. translators: 1: membership level name, 2: site name.
+#: includes/class-blokbay-pmpro-renewals.php:356
+#, php-format
+msgid "Renew your %1$s membership at %2$s"
+msgstr "Verlängern Sie Ihre Mitgliedschaft %1$s bei %2$s"
+
+#. translators: 1: membership level name, 2: renewal date.
+#: includes/class-blokbay-pmpro-renewals.php:360
+#, php-format
+msgid "Your %1$s membership renews on %2$s."
+msgstr "Ihre Mitgliedschaft %1$s verlängert sich am %2$s."
+
+#: includes/class-blokbay-pmpro-settings.php:136
+msgid "Accept USDT, USDC, ETH, BTC and SOL for your memberships. Each payment goes straight to your wallet: Blokbay never holds the funds. Fixed fee of 1% per payment, no monthly cost, no documents to send."
+msgstr "Nehmen Sie USDT, USDC, ETH, BTC und SOL für Ihre Mitgliedschaften an. Jede Zahlung geht direkt in Ihre Wallet: Blokbay verwahrt die Gelder nie. Feste Gebühr von 1 % pro Zahlung, keine Monatskosten, keine Dokumente einzureichen."
+
+#. translators: %s: address of the Blokbay dashboard.
+#: includes/class-blokbay-pmpro-settings.php:141
+#, php-format
+msgid "Create your keys in the Blokbay dashboard, \"Payments on your site\": %s"
+msgstr "Erstellen Sie Ihre Schlüssel im Blokbay-Dashboard unter „Zahlungen auf Ihrer Website“: %s"
+
+#: includes/class-blokbay-pmpro-settings.php:147
+msgid "The currency of your memberships is not accepted by Blokbay. Choose USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED in the Paid Memberships Pro settings."
+msgstr "Die Währung Ihrer Mitgliedschaften wird von Blokbay nicht akzeptiert. Wählen Sie USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD oder AED in den Einstellungen von Paid Memberships Pro."
+
+#: includes/class-blokbay-pmpro-settings.php:149
+msgid "Blokbay keys"
+msgstr "Blokbay-Schlüssel"
+
+#: includes/class-blokbay-pmpro-settings.php:152
+msgid "Secret key"
+msgstr "Geheimer Schlüssel"
+
+#: includes/class-blokbay-pmpro-settings.php:153 includes/class-blokbay-pmpro-settings.php:162
+msgid "Saved. Leave empty to keep it."
+msgstr "Gespeichert. Leer lassen, um ihn zu behalten."
+
+#: includes/class-blokbay-pmpro-settings.php:156
+msgid "Public key"
+msgstr "Öffentlicher Schlüssel"
+
+#: includes/class-blokbay-pmpro-settings.php:158
+msgid "Checked on every webhook."
+msgstr "Wird bei jedem Webhook geprüft."
+
+#: includes/class-blokbay-pmpro-settings.php:161
+msgid "Webhook signing secret"
+msgstr "Webhook-Signaturgeheimnis"
+
+#. translators: %s: webhook address of this site.
+#: includes/class-blokbay-pmpro-settings.php:167
+#, php-format
+msgid "In Blokbay set the webhook URL to: %s"
+msgstr "Tragen Sie in Blokbay diese Webhook-URL ein: %s"
+
+#: includes/class-blokbay-pmpro-settings.php:174
+msgid "API address"
+msgstr "API-Adresse"
+
+#: includes/class-blokbay-pmpro-settings.php:176
+msgid "Leave as it is."
+msgstr "Unverändert lassen."
+
+#: includes/class-blokbay-pmpro-settings.php:179
+msgid "Renewals"
+msgstr "Verlängerungen"
+
+#: includes/class-blokbay-pmpro-settings.php:180
+msgid "A crypto wallet cannot be charged automatically. Before each renewal date the member receives an email with a \"Pay now\" link; if the renewal is not paid by the end of the grace period, the membership expires."
+msgstr "Eine Krypto-Wallet kann nicht automatisch belastet werden. Vor jedem Verlängerungsdatum erhält das Mitglied eine E-Mail mit einem Link „Jetzt bezahlen“; wird die Verlängerung bis zum Ende der Kulanzfrist nicht bezahlt, läuft die Mitgliedschaft ab."
+
+#: includes/class-blokbay-pmpro-settings.php:183
+msgid "Send the payment link"
+msgstr "Zahlungslink senden"
+
+#: includes/class-blokbay-pmpro-settings.php:185
+msgid "days before the renewal date"
+msgstr "Tage vor dem Verlängerungsdatum"
+
+#: includes/class-blokbay-pmpro-settings.php:188
+msgid "Reminders"
+msgstr "Erinnerungen"
+
+#: includes/class-blokbay-pmpro-settings.php:190
+msgid "Days after the renewal date, separated by commas. Example: 0,3 (on the renewal date and three days later)."
+msgstr "Tage nach dem Verlängerungsdatum, durch Kommas getrennt. Beispiel: 0,3 (am Verlängerungstag und drei Tage später)."
+
+#: includes/class-blokbay-pmpro-settings.php:193
+msgid "Grace period"
+msgstr "Kulanzfrist"
+
+#: includes/class-blokbay-pmpro-settings.php:195
+msgid "days after the renewal date, then the membership expires"
+msgstr "Tage nach dem Verlängerungsdatum, danach läuft die Mitgliedschaft ab"
+
+#: includes/class-pmprogateway-blokbay.php:49
+msgid "Crypto (Blokbay)"
+msgstr "Krypto (Blokbay)"
+
+#: includes/class-pmprogateway-blokbay.php:69
+msgid "Members pay in USDT, USDC, ETH, BTC or SOL, straight to your wallet. Renewals are paid with a \"Pay now\" link sent by email; unpaid memberships expire after the grace period. 1% per payment."
+msgstr "Mitglieder zahlen in USDT, USDC, ETH, BTC oder SOL direkt in Ihre Wallet. Verlängerungen werden über einen per E-Mail gesendeten Link „Jetzt bezahlen“ bezahlt; unbezahlte Mitgliedschaften laufen nach der Kulanzfrist ab. 1 % pro Zahlung."
+
+#: includes/class-pmprogateway-blokbay.php:123
+msgid "Pay with crypto"
+msgstr "Mit Krypto bezahlen"
+
+#: includes/class-pmprogateway-blokbay.php:126
+msgid "After you press the button you choose the coin (USDT, USDC, ETH, BTC or SOL) and pay from your wallet or exchange, then you come back here."
+msgstr "Nach dem Klick auf die Schaltfläche wählen Sie die Kryptowährung (USDT, USDC, ETH, BTC oder SOL), zahlen aus Ihrer Wallet oder von Ihrer Börse und kehren dann hierher zurück."
+
+#: includes/class-pmprogateway-blokbay.php:128
+msgid "Renewals are never charged automatically: before each renewal you receive an email with a \"Pay now\" link."
+msgstr "Verlängerungen werden nie automatisch abgebucht: Vor jeder Verlängerung erhalten Sie eine E-Mail mit einem Link „Jetzt bezahlen“."
+
+#: includes/class-pmprogateway-blokbay.php:160
+msgid "Crypto payments are not configured yet. Please contact the site owner."
+msgstr "Krypto-Zahlungen sind noch nicht eingerichtet. Bitte wenden Sie sich an den Betreiber der Website."
+
+#: includes/class-pmprogateway-blokbay.php:164
+msgid "This currency cannot be paid in crypto. Please contact the site owner."
+msgstr "Diese Währung kann nicht in Krypto bezahlt werden. Bitte wenden Sie sich an den Betreiber der Website."
+
+#: includes/class-pmprogateway-blokbay.php:187
+msgid "This order is not waiting for a payment."
+msgstr "Diese Bestellung wartet nicht auf eine Zahlung."
+
+#: includes/class-pmprogateway-blokbay.php:190
+msgid "The crypto payment has not been received yet."
+msgstr "Die Krypto-Zahlung ist noch nicht eingegangen."
+
+#. Plugin Name of the plugin
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
+msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro"
+msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro"
+
+#. Description of the plugin
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
+msgid "Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a \"Pay now\" link, never charged automatically. 1% per payment."
+msgstr "Verkaufen Sie Mitgliedschaften und wiederkehrende Abonnements in Krypto mit Paid Memberships Pro: USDT, USDC, ETH, BTC und SOL direkt in Ihre Wallet. Verlängerungen werden per Link „Jetzt bezahlen“ bezahlt und nie automatisch abgebucht. 1 % pro Zahlung."

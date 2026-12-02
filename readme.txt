@@ -1,0 +1,150 @@
+=== Blokbay Crypto Payment Gateway for Paid Memberships Pro ===
+Contributors: blokbay
+Tags: crypto payment gateway, paid memberships pro, crypto subscriptions, usdt, bitcoin
+Requires at least: 6.7
+Tested up to: 7.1
+Requires PHP: 7.4
+Stable tag: 1.0.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+Crypto payment gateway for Paid Memberships Pro: sell memberships and subscriptions in USDT, USDC, ETH, BTC and SOL, paid to your wallet. 1% fee.
+
+== Description ==
+
+Blokbay Crypto Payment Gateway for Paid Memberships Pro lets membership sites, communities, newsletters and course creators accept crypto for one-time and recurring membership levels. Members pay in USDT, USDC, ETH, Bitcoin or SOL on a Blokbay payment page with your site name, and the membership level is given as soon as the payment is confirmed.
+
+Recurring levels work without automatic charges: before each renewal date the member receives an email with a "Pay now" link. If the renewal is not paid by the end of the grace period you choose, the membership expires.
+
+= Why accept crypto for memberships with Blokbay =
+
+* **The money arrives in your wallet right away.** When the member pays from a connected wallet, the payment is split in the same transaction by a public smart contract on the EVM networks: your share goes straight to your own wallet. When the member pays by address and QR code, they make two exact transfers, one of them to your address (Bitcoin always works this way).
+* **Blokbay never holds your funds.** There is no balance on our side, so there is nothing to be held, frozen or released later.
+* **No paperwork.** Open your Blokbay account with your email, add your wallet addresses and create your keys. No documents to send.
+* **Simple pricing.** A fixed 1% of each payment, withheld automatically: your wallet receives 99%. No monthly fee, no setup fee. The member pays the network fee of their own transfer.
+* **No chargebacks.** A confirmed blockchain transfer cannot be reversed by the payer.
+
+= Facts =
+
+* Works with: Paid Memberships Pro 3.5 or later (tested with 3.9.3), WordPress 6.7 or later, PHP 7.4 or later.
+* Coins and networks: USDT and USDC on Ethereum, BNB Smart Chain (BSC), Arbitrum, Polygon and Solana; USDC on Base; ETH on Ethereum, Base and Arbitrum; SOL on Solana; Bitcoin (BTC) from the equivalent of 100 USD.
+* Membership currencies: USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED. The member pays in crypto at the current exchange rate.
+* Level types: one-time payment, recurring (any billing cycle), free first period followed by paid renewals, trial amounts, billing limits.
+* Fee: 1% of each payment. No monthly cost.
+* Languages: English, Italian, French, German, Spanish, Portuguese (Brazil), Russian, Chinese (Simplified), Japanese, Hindi, Korean, Turkish, Indonesian, Arabic, Vietnamese and Polish.
+* License: GPLv2 or later.
+
+= How renewals work =
+
+1. At checkout the member pays the first period in crypto and gets the level.
+2. A few days before the renewal date (7 by default) the member receives an email with a "Pay now" link. Opening the link creates the renewal order and opens the payment page.
+3. On the renewal date, if the member has not paid yet, the renewal order is created as pending and reminders follow on the days you choose (on the renewal date and three days later by default).
+4. If the renewal is still unpaid at the end of the grace period (7 days by default), the level expires and the member receives an email with the link to join again.
+5. A payment that arrives after the level expired is still recorded, because the funds are already in your wallet: the level is given again for one period.
+
+Members can cancel from their account page as usual: no further links are sent and the level stays active until the end of the period already paid.
+
+= Security =
+
+* Signed webhooks (HMAC SHA-256, 5 minute tolerance), checked in constant time, with amount, currency and order reference checked before a membership is given.
+* Idempotent payment creation: a repeated attempt for the same order reuses the open payment.
+* "Pay now" and return links are signed for their own order or subscription.
+* The return to your site checks the payment status with the Blokbay API, so the membership is given even when the webhook is late.
+
+= Limits =
+
+* Renewals are never charged automatically: a crypto wallet cannot be charged without its owner, so each renewal is a payment link.
+* Blokbay works as the primary payment gateway of Paid Memberships Pro. It cannot yet be offered next to another gateway on the same checkout.
+* The payment method of a subscription cannot be "updated" from the billing page, because nothing is stored.
+* Refunds are sent by you from your wallet; there is no refund button.
+
+You remain responsible for your site, your memberships and your obligations towards your members and the authorities.
+
+== External services ==
+
+This plugin connects to the Blokbay payments service (https://blokbay.com), which is needed to create and confirm crypto payments. Nothing is sent until a member chooses to pay.
+
+What is sent and when:
+
+* When a member checks out, or opens a "Pay now" link of a renewal, the plugin sends to `https://blokbay.com/api/v1/payments`, with your secret key: the order amount and currency, a reference (`pmpro-` followed by the order code), a description (level name and site name), the email of the member, the return address on your site (it contains the order code and a signed key) and the cancel address, with an `Idempotency-Key` header built from the order code and the amount. The member is then redirected to the Blokbay payment page `https://blokbay.com/pay/<payment id>`.
+* When the member comes back, when a "Pay now" link is opened again, or when an admin rechecks a pending order, the plugin asks `https://blokbay.com/api/v1/payments/<payment id>` for the payment status (no member data is sent).
+* Blokbay sends signed webhook requests to your site (`https://your-site/?blokbay-pmpro-listener=1`) when a payment is paid or expires. The plugin only reads them.
+
+No data is sent to any other service, and the plugin does not collect usage statistics. The renewal emails are sent by your own WordPress site.
+
+* Terms of service: https://blokbay.com/terms
+* Privacy policy: https://blokbay.com/privacy
+* API documentation: https://blokbay.com/docs/api
+
+== Installation ==
+
+1. Install and activate Paid Memberships Pro (3.5 or later).
+2. Install this plugin from Plugins > Add New (search "Blokbay Paid Memberships Pro"), or upload the zip in Plugins > Add New > Upload Plugin, then activate it.
+3. Open your Blokbay dashboard at https://blokbay.com/dashboard/gateway ("Payments on your site"): add your wallet addresses, create the secret key (shown only once) and copy the public key and the webhook signing secret.
+4. In Memberships > Settings > Payment Gateways, open "Crypto (Blokbay)", paste the three keys, check the renewal settings and save.
+5. In the Blokbay dashboard set the webhook URL shown on the settings page (`https://your-site/?blokbay-pmpro-listener=1`) and press "Send a test event".
+6. In Memberships > Settings > Payment Gateways choose "Crypto (Blokbay)" as the payment gateway, with the environment "Live/Production".
+7. Make a small real payment (from the equivalent of 1 USD with stablecoins on Polygon or Base the network fee is a few cents). There is no test mode with fake money.
+
+== Frequently Asked Questions ==
+
+= How do I accept crypto payments for memberships in WordPress? =
+
+Install Paid Memberships Pro and this plugin, paste your Blokbay keys in Memberships > Settings > Payment Gateways > Crypto (Blokbay) and choose it as the payment gateway. Members then pay their level in USDT, USDC, ETH, BTC or SOL.
+
+= Can I sell recurring subscriptions paid in crypto? =
+
+Yes. Recurring levels are renewed with a "Pay now" link sent by email before each renewal date, with reminders and a grace period. Nothing is charged automatically, so members are never charged by surprise.
+
+= What happens if a member does not pay the renewal? =
+
+The membership stays active during the grace period you choose. At the end of the grace period the level expires and the member receives an email with the link to join again.
+
+= Does Blokbay hold my money? =
+
+No. Payments from a connected wallet are split in the same transaction and your share goes straight to your wallet. Payments by address and QR code are two exact transfers made by the member, one of them to your address. Blokbay has no balance in your name.
+
+= How much does it cost? =
+
+A fixed 1% of each payment, withheld automatically. There is no monthly fee and no fixed cost.
+
+= Do I have to send documents to open an account? =
+
+No. You open the account with your email and add your wallet addresses.
+
+= Can members pay with Bitcoin? =
+
+Yes, from the equivalent of 100 USD. Smaller amounts can be paid with USDT, USDC, ETH or SOL.
+
+= Is Paid Memberships Pro still available after it left WordPress.org? =
+
+Yes. The free core plugin is distributed by its authors from paidmembershipspro.com and from their GitHub repository. This gateway works with it.
+
+= Can I use Blokbay together with Stripe or PayPal? =
+
+Not on the same checkout yet: Blokbay must be the primary payment gateway of Paid Memberships Pro.
+
+= Is there a test mode? =
+
+There is no test mode with fake money, so that a test can never give real memberships. A real payment of 1 USD with USDC on Polygon or Base costs a few cents of network fee.
+
+= Where do I get support? =
+
+Use the support forum of this plugin or write to mail@blokbay.com.
+
+== Screenshots ==
+
+1. The checkout with "Pay with crypto".
+2. The Blokbay payment page: the member chooses the coin and pays from their wallet.
+3. Memberships > Settings > Payment Gateways > Crypto (Blokbay): keys and renewal rules.
+4. The renewal email with the "Pay now" link.
+
+== Changelog ==
+
+= 1.0.0 =
+* First release: crypto payment gateway for Paid Memberships Pro with one-time and recurring levels, renewals with "Pay now" links, reminders, grace period and expiry, late payments recorded, signed webhooks, status check on return, translations in 15 languages.
+
+== Upgrade Notice ==
+
+= 1.0.0 =
+First release.

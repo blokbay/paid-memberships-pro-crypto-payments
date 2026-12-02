@@ -1,4 +1,4 @@
-=== Blokbay Crypto Payment Gateway for Paid Memberships Pro ===
+=== Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC ===
 Contributors: blokbay
 Tags: crypto payment gateway, paid memberships pro, crypto subscriptions, usdt, bitcoin
 Requires at least: 6.7
@@ -8,11 +8,11 @@ Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Crypto payment gateway for Paid Memberships Pro: sell memberships and subscriptions in USDT, USDC, ETH, BTC and SOL, paid to your wallet. 1% fee.
+Decentralized Crypto Payment Gateway for Paid Memberships Pro: memberships in USDT, USDC, ETH, BTC and SOL to your wallet. 1% fee.
 
 == Description ==
 
-Blokbay Crypto Payment Gateway for Paid Memberships Pro lets membership sites, communities, newsletters and course creators accept crypto for one-time and recurring membership levels. Members pay in USDT, USDC, ETH, Bitcoin or SOL on a Blokbay payment page with your site name, and the membership level is given as soon as the payment is confirmed.
+Decentralized Crypto Payment Gateway. Blokbay Crypto Payment Gateway for Paid Memberships Pro lets membership sites, communities, newsletters and course creators accept crypto for one-time and recurring membership levels. Members pay in USDT, USDC, ETH, Bitcoin or SOL on a Blokbay payment page with your site name, and the membership level is given as soon as the payment is confirmed.
 
 Recurring levels work without automatic charges: before each renewal date the member receives an email with a "Pay now" link. If the renewal is not paid by the end of the grace period you choose, the membership expires.
 

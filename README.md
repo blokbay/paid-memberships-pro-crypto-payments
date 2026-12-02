@@ -1,6 +1,6 @@
 <p align="center"><img src=".github/blokbay-logo.png" alt="Blokbay" height="48"></p>
 
-# Blokbay Crypto Payment Gateway for Paid Memberships Pro: USDT, USDC, Bitcoin
+# Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC
 
 > **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
 

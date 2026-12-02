@@ -455,10 +455,10 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
-msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro"
+msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC"
 msgstr ""
 
 #. Description of the plugin
 #: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
-msgid "Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a \"Pay now\" link, never charged automatically. 1% per payment."
+msgid "Decentralized Crypto Payment Gateway. Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a \"Pay now\" link, never charged automatically. 1% per payment."
 msgstr ""

@@ -456,10 +456,10 @@ msgstr "尚未收到加密货币付款。"
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
-msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro"
-msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro"
+msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC"
+msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC"
 
 #. Description of the plugin
 #: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
-msgid "Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a \"Pay now\" link, never charged automatically. 1% per payment."
-msgstr "通过 Paid Memberships Pro 以加密货币销售会员资格和定期订阅：USDT、USDC、ETH、BTC 和 SOL 直接付到您的钱包。续费通过“立即支付”链接完成，绝不自动扣款。每笔付款 1%。"
+msgid "Decentralized Crypto Payment Gateway. Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a \"Pay now\" link, never charged automatically. 1% per payment."
+msgstr "Decentralized Crypto Payment Gateway. 通过 Paid Memberships Pro 以加密货币销售会员资格和定期订阅：USDT、USDC、ETH、BTC 和 SOL 直接付到您的钱包。续费通过“立即支付”链接完成，绝不自动扣款。每笔付款 1%。"

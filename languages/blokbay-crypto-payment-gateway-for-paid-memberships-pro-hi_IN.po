@@ -456,10 +456,10 @@ msgstr "क्रिप्टो भुगतान अभी तक नही�
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
-msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro"
-msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro"
+msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC"
+msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC"
 
 #. Description of the plugin
 #: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
-msgid "Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a \"Pay now\" link, never charged automatically. 1% per payment."
-msgstr "Paid Memberships Pro के साथ सदस्यताएँ और आवर्ती सब्सक्रिप्शन क्रिप्टो में बेचें: USDT, USDC, ETH, BTC और SOL सीधे आपके वॉलेट में। नवीनीकरण का भुगतान \"अभी भुगतान करें\" लिंक से होता है, कभी अपने-आप नहीं काटा जाता। हर भुगतान पर 1%।"
+msgid "Decentralized Crypto Payment Gateway. Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a \"Pay now\" link, never charged automatically. 1% per payment."
+msgstr "Decentralized Crypto Payment Gateway. Paid Memberships Pro के साथ सदस्यताएँ और आवर्ती सब्सक्रिप्शन क्रिप्टो में बेचें: USDT, USDC, ETH, BTC और SOL सीधे आपके वॉलेट में। नवीनीकरण का भुगतान \"अभी भुगतान करें\" लिंक से होता है, कभी अपने-आप नहीं काटा जाता। हर भुगतान पर 1%।"

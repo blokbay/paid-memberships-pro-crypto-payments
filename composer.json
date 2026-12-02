@@ -1,6 +1,6 @@
 {
   "name": "blokbay/paid-memberships-pro-crypto-payments",
-  "description": "Crypto payment gateway for Paid Memberships Pro: memberships and subscriptions paid in USDT, USDC, Bitcoin, ETH and SOL, straight to your wallet. 1% fee.",
+  "description": "Decentralized Crypto Payment Gateway. Crypto payment gateway for Paid Memberships Pro: memberships and subscriptions paid in USDT, USDC, Bitcoin, ETH and SOL, straight to your wallet. 1% fee.",
   "type": "wordpress-plugin",
   "license": "GPL-2.0-or-later",
   "homepage": "https://blokbay.com/crypto-payment-gateway/paid-memberships-pro",

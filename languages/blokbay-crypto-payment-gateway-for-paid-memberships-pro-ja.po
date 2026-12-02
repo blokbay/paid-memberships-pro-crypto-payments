@@ -456,10 +456,10 @@ msgstr "暗号資産での支払いはまだ届いていません。"
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
-msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro"
-msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro"
+msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC"
+msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC"
 
 #. Description of the plugin
 #: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
-msgid "Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a \"Pay now\" link, never charged automatically. 1% per payment."
-msgstr "Paid Memberships Pro で会員権と定期サブスクリプションを暗号資産で販売：USDT、USDC、ETH、BTC、SOL があなたのウォレットに直接支払われます。更新は「今すぐ支払う」リンクで支払われ、自動で請求されることはありません。1 回の支払いにつき 1%。"
+msgid "Decentralized Crypto Payment Gateway. Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a \"Pay now\" link, never charged automatically. 1% per payment."
+msgstr "Decentralized Crypto Payment Gateway. Paid Memberships Pro で会員権と定期サブスクリプションを暗号資産で販売：USDT、USDC、ETH、BTC、SOL があなたのウォレットに直接支払われます。更新は「今すぐ支払う」リンクで支払われ、自動で請求されることはありません。1 回の支払いにつき 1%。"

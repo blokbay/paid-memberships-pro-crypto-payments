@@ -456,10 +456,10 @@ msgstr "Kripto ödemesi henüz alınmadı."
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
-msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro"
-msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro"
+msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC"
+msgstr "Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC"
 
 #. Description of the plugin
 #: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php
-msgid "Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a \"Pay now\" link, never charged automatically. 1% per payment."
-msgstr "Paid Memberships Pro ile üyelikleri ve yinelenen abonelikleri kripto karşılığında satın: USDT, USDC, ETH, BTC ve SOL doğrudan cüzdanınıza ödenir. Yenilemeler \"Şimdi öde\" bağlantısıyla ödenir, asla otomatik tahsil edilmez. Ödeme başına %1."
+msgid "Decentralized Crypto Payment Gateway. Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a \"Pay now\" link, never charged automatically. 1% per payment."
+msgstr "Decentralized Crypto Payment Gateway. Paid Memberships Pro ile üyelikleri ve yinelenen abonelikleri kripto karşılığında satın: USDT, USDC, ETH, BTC ve SOL doğrudan cüzdanınıza ödenir. Yenilemeler \"Şimdi öde\" bağlantısıyla ödenir, asla otomatik tahsil edilmez. Ödeme başına %1."

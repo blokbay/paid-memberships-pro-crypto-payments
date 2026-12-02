@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name:       Blokbay Crypto Payment Gateway for Paid Memberships Pro
+ * Plugin Name:       Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC
  * Plugin URI:        https://blokbay.com/crypto-payment-gateway
- * Description:       Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a "Pay now" link, never charged automatically. 1% per payment.
+ * Description:       Decentralized Crypto Payment Gateway. Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a "Pay now" link, never charged automatically. 1% per payment.
  * Version:           1.1.0
  * Requires at least: 6.7
  * Requires PHP:      7.4

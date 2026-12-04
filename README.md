@@ -53,7 +53,7 @@ A real payment of 1 USD with USDC on Polygon or Base also stays available, for a
 | Renewal model | Email with a Pay now link before each renewal (no automatic wallet charge) |
 | Requirements | WordPress 6.7+, Paid Memberships Pro 3.5+ (tested with 3.9.3), PHP 7.4+ |
 | License | GPL-2.0-or-later |
-| Version | 1.1.0 |
+| Version | 1.1.1 |
 
 ## Limits
 - Blokbay works as the **primary** payment gateway of Paid Memberships Pro: it cannot yet be offered next to Stripe or PayPal on the same checkout.

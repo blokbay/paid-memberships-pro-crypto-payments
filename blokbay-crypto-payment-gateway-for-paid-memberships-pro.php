@@ -3,7 +3,7 @@
  * Plugin Name:       Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC
  * Plugin URI:        https://blokbay.com/crypto-payment-gateway
  * Description:       Decentralized Crypto Payment Gateway. Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a "Pay now" link, never charged automatically. 1% per payment.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 6.7
  * Requires PHP:      7.4
  * Author:            Blokbay
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BLOKBAY_PMPRO_VERSION', '1.1.0' );
+define( 'BLOKBAY_PMPRO_VERSION', '1.1.1' );
 define( 'BLOKBAY_PMPRO_FILE', __FILE__ );
 
 require_once __DIR__ . '/includes/class-blokbay-pmpro-api.php';
@@ -26,14 +26,6 @@ require_once __DIR__ . '/includes/class-blokbay-pmpro-connect.php';
 require_once __DIR__ . '/includes/class-blokbay-pmpro-settings.php';
 require_once __DIR__ . '/includes/class-blokbay-pmpro-payments.php';
 require_once __DIR__ . '/includes/class-blokbay-pmpro-renewals.php';
-
-/**
- * Loads the translations shipped in /languages (the language packs of WordPress.org take precedence when they exist).
- */
-function blokbay_pmpro_load_textdomain() {
-	load_plugin_textdomain( 'blokbay-crypto-payment-gateway-for-paid-memberships-pro', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' ); // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- bundled translations in 15 languages until the language packs exist.
-}
-add_action( 'init', 'blokbay_pmpro_load_textdomain', 1 );
 
 /**
  * One-click connection to Blokbay and status panel (payment settings of Paid Memberships Pro).

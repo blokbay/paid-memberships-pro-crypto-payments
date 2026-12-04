@@ -23,6 +23,7 @@ if ( is_multisite() ) {
 		delete_option( 'blokbay_pmpro_webhook_ok' );
 		delete_option( 'blokbay_pmpro_coins' );
 		delete_transient( 'blokbay_pmpro_connect_status' );
+		delete_transient( 'blokbay_pmpro_account' );
 		wp_clear_scheduled_hook( 'blokbay_pmpro_renewals' );
 		restore_current_blog();
 	}
@@ -32,5 +33,6 @@ if ( is_multisite() ) {
 	delete_option( 'blokbay_pmpro_webhook_ok' );
 	delete_option( 'blokbay_pmpro_coins' );
 	delete_transient( 'blokbay_pmpro_connect_status' );
+	delete_transient( 'blokbay_pmpro_account' );
 	wp_clear_scheduled_hook( 'blokbay_pmpro_renewals' );
 }

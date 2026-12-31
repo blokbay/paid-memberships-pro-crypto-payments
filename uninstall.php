@@ -36,3 +36,6 @@ if ( is_multisite() ) {
 	delete_transient( 'blokbay_pmpro_account' );
 	wp_clear_scheduled_hook( 'blokbay_pmpro_renewals' );
 }
+
+require_once __DIR__ . '/includes/class-blokbay-pmpro-chat.php';
+Blokbay_PMPro_Chat::uninstall( WP_UNINSTALL_PLUGIN );

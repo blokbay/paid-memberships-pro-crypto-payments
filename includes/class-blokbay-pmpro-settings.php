@@ -163,6 +163,7 @@ class Blokbay_PMPro_Settings {
 		$o = self::OPTION;
 		$c = Blokbay_PMPro_API::supported( (string) get_option( 'pmpro_currency', 'USD' ) );
 		echo Blokbay_PMPro_Connect::settings_top( self::api() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- HTML built and escaped piece by piece in Blokbay_PMPro_Connect (it contains form fields, which wp_kses_post would remove).
+		blokbay_pmpro_chat_row();
 		?>
 		<p><?php esc_html_e( 'Accept USDT, USDC, ETH, BTC and SOL for your memberships. Each payment goes straight to your wallet: Blokbay never holds the funds. Fixed fee of 1% per payment, no monthly cost, no documents to send.', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' ); ?></p>
 		<p>

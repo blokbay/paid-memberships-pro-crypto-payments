@@ -3,7 +3,7 @@
  * Plugin Name:       Blokbay Crypto Payment Gateway for Paid Memberships Pro – Decentralized USDT & USDC
  * Plugin URI:        https://blokbay.com/crypto-payment-gateway
  * Description:       Decentralized Crypto Payment Gateway. Sell memberships and recurring subscriptions in crypto with Paid Memberships Pro: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Renewals are paid with a "Pay now" link, never charged automatically. 1% per payment.
- * Version:           1.1.1
+ * Version:           1.2.0
  * Requires at least: 6.7
  * Requires PHP:      7.4
  * Author:            Blokbay
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BLOKBAY_PMPRO_VERSION', '1.1.1' );
+define( 'BLOKBAY_PMPRO_VERSION', '1.2.0' );
 define( 'BLOKBAY_PMPRO_FILE', __FILE__ );
 
 require_once __DIR__ . '/includes/class-blokbay-pmpro-api.php';
@@ -56,8 +56,20 @@ function blokbay_pmpro_boot() {
 	add_action( 'init', array( 'PMProGateway_blokbay', 'init' ) );
 	Blokbay_PMPro_Payments::instance();
 	Blokbay_PMPro_Renewals::instance();
+	require_once __DIR__ . '/includes/class-blokbay-pmpro-chat.php';
+	Blokbay_PMPro_Chat::init( __FILE__, BLOKBAY_PMPRO_VERSION );
 }
 add_action( 'plugins_loaded', 'blokbay_pmpro_boot', 20 );
+
+/**
+ * One line under the settings of the plugin, with the link to the settings of the optional chat button.
+ */
+function blokbay_pmpro_chat_row() {
+	if ( ! current_user_can( Blokbay_PMPro_Chat::CAPABILITY ) ) {
+		return;
+	}
+	echo '<p id="blokbay-chat-row"><strong>' . esc_html__( 'Chat button', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' ) . ':</strong> ' . esc_html__( 'Give your customers a private way to write to you. It is optional and off until you turn it on.', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' ) . ' <a href="' . esc_url( Blokbay_PMPro_Chat::settings_url() ) . '">' . esc_html__( 'Set up the chat button', 'blokbay-crypto-payment-gateway-for-paid-memberships-pro' ) . '</a></p>';
+}
 
 /**
  * Notice shown when Paid Memberships Pro is not active.

@@ -12,12 +12,214 @@ msgstr ""
 "X-Domain: blokbay-crypto-payment-gateway-for-paid-memberships-pro\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:69
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:71 includes/class-blokbay-pmpro-chat.php:429 includes/class-blokbay-pmpro-chat.php:499
+msgid "Chat button"
+msgstr ""
+
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:71
+msgid "Give your customers a private way to write to you. It is optional and off until you turn it on."
+msgstr ""
+
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:71
+msgid "Set up the chat button"
+msgstr ""
+
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:81
 msgid "Blokbay Crypto Payment Gateway for Paid Memberships Pro needs the Paid Memberships Pro plugin. Install and activate it to accept crypto payments for your memberships."
 msgstr ""
 
-#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:98 includes/class-pmprogateway-blokbay.php:79
+#: blokbay-crypto-payment-gateway-for-paid-memberships-pro.php:110 includes/class-pmprogateway-blokbay.php:79
 msgid "Settings"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:136
+msgid "Message us privately"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:229
+msgid "The nickname is too short: at least 5 characters."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:231
+msgid "The nickname is too long: at most 32 characters."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:233
+msgid "The nickname must start with a letter."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:235
+msgid "The nickname cannot contain a double underscore or end with an underscore."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:237
+msgid "Use only letters a-z, numbers and underscore, or paste your personal link: https://chat.blokbay.com/@yourname"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:332
+msgid "Private chat"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:334 includes/class-blokbay-pmpro-chat.php:566
+msgid "You sign in with a crypto wallet"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:360
+msgid "(opens Blokbay Chat in a new tab)"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:375 includes/class-blokbay-pmpro-chat.php:403 includes/class-blokbay-pmpro-chat.php:465
+msgid "Blokbay Chat"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:404
+msgid "Our site has a button that opens a private chat with us on Blokbay Chat (chat.blokbay.com), a separate service with its own terms. The button is a plain link: it sets no cookies and sends nothing to Blokbay Chat until you follow it."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:448
+msgid "Nickname not saved."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:466
+msgid "Give your customers a private way to write to you. The button opens an end-to-end encrypted chat with you on Blokbay Chat: only you and your customer can read the messages."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:469
+msgid "The button is not on your site: it appears after you turn it on and save your nickname."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:473
+msgid "Not on Blokbay Chat yet?"
+msgstr ""
+
+#. translators: %s: link to chat.blokbay.com
+#: includes/class-blokbay-pmpro-chat.php:479
+#, php-format
+msgid "Open %s in the browser where you have a crypto wallet such as MetaMask."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:484
+msgid "Connect the wallet and sign in. No password, no email, no phone number: your wallet is your account. Signing in sends no transaction and costs nothing."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:485
+msgid "Choose your @nickname with care: each wallet has one, and it cannot be changed later. People who know it can see your wallet address in the chat, so you may prefer a wallet used only for your shop."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:486
+msgid "Come back here, turn the button on, write the nickname below and save."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:488
+msgid "So you do not miss a customer"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:490
+msgid "Turn on notifications in your Blokbay Chat profile, on the device you use most."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:491
+msgid "The first message of each new customer arrives as a request. Accept it in the chat: until you do, you cannot reply."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:500
+msgid "Show the chat button on my site"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:503
+msgid "Your nickname"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:506
+msgid "Your @nickname on Blokbay Chat, or your personal link. Leave it empty to take the button off the site."
+msgstr ""
+
+#. translators: %s: personal link on Blokbay Chat
+#: includes/class-blokbay-pmpro-chat.php:512
+#, php-format
+msgid "The button opens %s. We cannot check that a nickname exists: open the link once and make sure it is yours."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:521
+msgid "Button text"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:524
+msgid "A line under it tells customers that they sign in with a crypto wallet, so nobody is surprised."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:528 includes/class-blokbay-pmpro-chat.php:629
+msgid "Where to show it"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:532 includes/class-blokbay-pmpro-chat.php:537
+msgid "Position"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:540
+msgid "Bottom right corner"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:541
+msgid "Bottom left corner"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:548 includes/class-blokbay-pmpro-chat.php:553
+msgid "Color"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:556
+msgid "Dark"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:557
+msgid "Light"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:565
+msgid "Preview"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:573
+msgid "Customers can also send you USDC or USDT in the chat, from their wallet to yours. The chat does not hold the funds. The fee is 1% and is paid by the person who receives: you get 99%. Messages are private; payments are transactions on a public blockchain."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:575
+msgid "What Blokbay Chat stores"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:576
+msgid "Terms of use of Blokbay Chat"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:623
+msgid "On the whole site"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:624
+msgid "Only on the pages I choose below"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:627
+msgid "Only on WooCommerce product pages"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:627
+msgid "Only on WooCommerce product pages (WooCommerce is not active)"
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:630
+msgid "The button never appears on the cart and checkout pages."
+msgstr ""
+
+#: includes/class-blokbay-pmpro-chat.php:635
+msgid "Pages"
+msgstr ""
+
+#. translators: %d: page ID
+#: includes/class-blokbay-pmpro-chat.php:644
+#, php-format
+msgid "Page %d (no title)"
 msgstr ""
 
 #: includes/class-blokbay-pmpro-connect.php:204
@@ -341,87 +543,87 @@ msgstr ""
 msgid "Your %1$s membership renews on %2$s."
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:167
+#: includes/class-blokbay-pmpro-settings.php:168
 msgid "Accept USDT, USDC, ETH, BTC and SOL for your memberships. Each payment goes straight to your wallet: Blokbay never holds the funds. Fixed fee of 1% per payment, no monthly cost, no documents to send."
 msgstr ""
 
 #. translators: %s: address of the Blokbay dashboard.
-#: includes/class-blokbay-pmpro-settings.php:172
+#: includes/class-blokbay-pmpro-settings.php:173
 #, php-format
 msgid "Create your keys in the Blokbay dashboard, \"Payments on your site\": %s"
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:178
+#: includes/class-blokbay-pmpro-settings.php:179
 msgid "The currency of your memberships is not accepted by Blokbay. Choose USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED in the Paid Memberships Pro settings."
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:180
+#: includes/class-blokbay-pmpro-settings.php:181
 msgid "Blokbay keys"
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:183
+#: includes/class-blokbay-pmpro-settings.php:184
 msgid "Secret key"
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:184 includes/class-blokbay-pmpro-settings.php:193
+#: includes/class-blokbay-pmpro-settings.php:185 includes/class-blokbay-pmpro-settings.php:194
 msgid "Saved. Leave empty to keep it."
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:187
+#: includes/class-blokbay-pmpro-settings.php:188
 msgid "Public key"
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:189
+#: includes/class-blokbay-pmpro-settings.php:190
 msgid "Checked on every webhook."
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:192
+#: includes/class-blokbay-pmpro-settings.php:193
 msgid "Webhook signing secret"
 msgstr ""
 
 #. translators: %s: webhook address of this site.
-#: includes/class-blokbay-pmpro-settings.php:198
+#: includes/class-blokbay-pmpro-settings.php:199
 #, php-format
 msgid "In Blokbay set the webhook URL to: %s"
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:205
+#: includes/class-blokbay-pmpro-settings.php:206
 msgid "API address"
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:207
+#: includes/class-blokbay-pmpro-settings.php:208
 msgid "Leave as it is."
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:210
+#: includes/class-blokbay-pmpro-settings.php:211
 msgid "Renewals"
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:211
+#: includes/class-blokbay-pmpro-settings.php:212
 msgid "A crypto wallet cannot be charged automatically. Before each renewal date the member receives an email with a \"Pay now\" link; if the renewal is not paid by the end of the grace period, the membership expires."
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:214
+#: includes/class-blokbay-pmpro-settings.php:215
 msgid "Send the payment link"
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:216
+#: includes/class-blokbay-pmpro-settings.php:217
 msgid "days before the renewal date"
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:219
+#: includes/class-blokbay-pmpro-settings.php:220
 msgid "Reminders"
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:221
+#: includes/class-blokbay-pmpro-settings.php:222
 msgid "Days after the renewal date, separated by commas. Example: 0,3 (on the renewal date and three days later)."
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:224
+#: includes/class-blokbay-pmpro-settings.php:225
 msgid "Grace period"
 msgstr ""
 
-#: includes/class-blokbay-pmpro-settings.php:226
+#: includes/class-blokbay-pmpro-settings.php:227
 msgid "days after the renewal date, then the membership expires"
 msgstr ""
 
